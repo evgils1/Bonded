@@ -12,7 +12,7 @@ public class MainMenu : MonoBehaviour
 
     public void Settings()
     {
-        Debug.Log("Settings Pressed");
+        SceneManager.LoadScene("Settings");
     }
     public void QuitGame()
     {
