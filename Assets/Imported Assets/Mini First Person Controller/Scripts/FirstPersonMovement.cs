@@ -15,6 +15,9 @@ public class FirstPersonMovement : MonoBehaviour
     /// <summary> Functions to override movement speed. Will use the last added override. </summary>
     public List<System.Func<float>> speedOverrides = new List<System.Func<float>>();
 
+    [Header("Animation")]
+    private Animator animator;
+
 
 
     void Awake()
@@ -33,6 +36,8 @@ public class FirstPersonMovement : MonoBehaviour
         if (speedOverrides.Count > 0)
         {
             targetMovingSpeed = speedOverrides[speedOverrides.Count - 1]();
+            Debug.Log("Using speed override: " + targetMovingSpeed);
+            animator.SetBool("Running", true);
         }
 
         // Get targetVelocity from input.

@@ -12,6 +12,8 @@ public class PauseMenu : MonoBehaviour
     private GameObject menuButton;
     [SerializeField]
     private GameObject title;
+    [SerializeField]
+    private GameObject background;
 
     public static bool isGamePaused;
 
@@ -23,12 +25,17 @@ public class PauseMenu : MonoBehaviour
         settingsButton.SetActive(false);
         menuButton.SetActive(false);
         title.SetActive(false);
+        background.SetActive(false);
     }
     private void Update()
     {
-        if (Input.GetKeyDown(KeyCode.Escape))
+        if (Input.GetKeyDown(KeyCode.Escape) && isGamePaused == false)
         {
             TriggerPause();
+        }
+        else if (Input.GetKeyDown(KeyCode.Escape) && isGamePaused == true)
+        {
+            ResumeGame();
         }
     }
     public void TriggerPause()
@@ -39,6 +46,7 @@ public class PauseMenu : MonoBehaviour
         settingsButton.SetActive(true);
         menuButton.SetActive(true);
         title.SetActive(true);
+        background.SetActive(true);
 
     }
 
@@ -49,6 +57,7 @@ public class PauseMenu : MonoBehaviour
         menuButton.SetActive(false);
         title.SetActive(false);
         isGamePaused = false;
+        background.SetActive(false);
 
     }
 
