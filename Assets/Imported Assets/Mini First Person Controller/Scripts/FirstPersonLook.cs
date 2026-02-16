@@ -24,6 +24,7 @@ public class FirstPersonLook : MonoBehaviour
     {
         // Lock the mouse cursor to the game screen.
         Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false;
     }
 
     void Update()
@@ -31,7 +32,7 @@ public class FirstPersonLook : MonoBehaviour
 
         if (Input.GetKeyDown(KeyCode.Escape))
         {
-            gameObject.GetComponentInParent<FirstPersonMovement>().enabled = false;
+            gameObject.GetComponentInParent<PlayerMovement>().enabled = false;
             Cursor.visible = true;
             Cursor.lockState = CursorLockMode.None;
         }
@@ -57,10 +58,12 @@ public class FirstPersonLook : MonoBehaviour
             character.localRotation = Quaternion.AngleAxis(velocity.x, Vector3.up);
         }
         //if game is paused nothing should be done
+       // Cursor.visible = true;
+        //Cursor.lockState = CursorLockMode.None;
     }
     public void ResumeGame()
     {
-        gameObject.GetComponentInParent<FirstPersonMovement>().enabled = true;
+        gameObject.GetComponentInParent<PlayerMovement>().enabled = true;
         Cursor.visible = false;
         Cursor.lockState = CursorLockMode.Locked;
     }
