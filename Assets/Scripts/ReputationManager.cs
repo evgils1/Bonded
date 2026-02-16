@@ -3,19 +3,23 @@ using UnityEngine;
 public class ReputationManager : MonoBehaviour
 {
     [HideInInspector]
-    public float max = 100;
+    public float max;
     [HideInInspector]
-    public float min = 0;
+    public float min;
 
     [HideInInspector]
     public float reputation;
     [HideInInspector]
     public float reputationChangeRate;
 
+    private float currentReputation;
+
     private void Start()
     {
         reputationChangeRate = 5;
         reputation = 15;
+        max = 100;
+        min = 0;
     }
 
     private void Update()
@@ -39,7 +43,8 @@ public class ReputationManager : MonoBehaviour
 
     public void DecreaseReputation(float amount)
     {
-        reputation = reputation - amount;
+        currentReputation = reputation;
+        reputation = currentReputation - amount;
         if (reputation < min)
         {
             reputation = min;
@@ -49,8 +54,9 @@ public class ReputationManager : MonoBehaviour
 
     public void IncreaseReputation(float amount)
     {
-        Debug.Log("Increasing reputation by: " + reputationChangeRate);
-        reputation = reputation + amount;
+        currentReputation = reputation;
+        Debug.Log("Current reputation before increase: " + currentReputation + ", reputation value: " + reputation);
+        reputation = currentReputation + amount;
         if (reputation > max)
         {
             reputation = max;

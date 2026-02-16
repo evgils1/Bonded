@@ -41,7 +41,6 @@ public class PauseMenu : MonoBehaviour
     public void TriggerPause()
     {
         isGamePaused = true;
-        Debug.Log("Pause Menu");
         resumeButton.SetActive(true);
         settingsButton.SetActive(true);
         menuButton.SetActive(true);
