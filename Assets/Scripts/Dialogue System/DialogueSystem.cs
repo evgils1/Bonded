@@ -1,4 +1,7 @@
 using UnityEngine;
+using TMPro;
+using UnityEngine.UI;
+using System.Collections;
 
 public class DialogueSystem : MonoBehaviour
 {
@@ -11,33 +14,39 @@ public class DialogueSystem : MonoBehaviour
 
     [Header("Dialogue UI")]
     [SerializeField] private GameObject dialogueBackground;
-    [SerializeField] private GameObject dialogueText;
-    [SerializeField] private GameObject dialoguePrompt;
     private static bool isGamePaused;
+
+
+    public NPCDialogue dialogueData;
+    public GameObject dialoguePanel;
+    public TMP_Text dialogueText, nameText;
+    public Image npcPortrait;
+    private AudioSource voice;
+
+    private int dialogueIndex;
+    private bool isTyping, isDialogueActive;
 
     private void Start()
     {
+        voice = GetComponent<AudioSource>();
         interactionPrompt.SetActive(false);
         interactionText.SetActive(false);
         dialogueBackground.SetActive(false);
-        dialogueText.SetActive(false);
-        dialoguePrompt.SetActive(false);
 
     }
     private void Update()
     {
-        if(playerDetection)
+        if(playerDetection && !isDialogueActive)
         {
             if(Input.GetKeyDown(KeyCode.E))
             {
                 Debug.Log("Interacting with NPC");
-                // Here you would trigger your dialogue system, such as opening a dialogue UI or starting a conversation.
                 OpenDialogue();
             }
-            if (Input.GetKeyDown(KeyCode.Return))
-            {
-                CloseDialogue();
-            }
+        }
+        if(playerDetection && isDialogueActive)
+        {
+            NextLine();
         }
     }
 
@@ -49,7 +58,6 @@ public class DialogueSystem : MonoBehaviour
             playerDetection = true;
             interactionPrompt.SetActive(true);
             interactionText.SetActive(true);
-            Debug.Log("Player detected");
         }
     }
 
@@ -60,7 +68,6 @@ public class DialogueSystem : MonoBehaviour
                 playerDetection = false;
                 interactionPrompt.SetActive(false);
                 interactionText.SetActive(false);
-                Debug.Log("Player left");
             }
     }
 
@@ -72,14 +79,37 @@ public class DialogueSystem : MonoBehaviour
         //disable player movement & player look & unlock cursor
         //enable dialogue UI
         dialogueBackground.SetActive(true);
-        dialogueText.SetActive(true);
-        dialoguePrompt.SetActive(true);
+
         interactionPrompt.SetActive(false);
         interactionText.SetActive(false);
 
+        isDialogueActive = true;
+        dialogueIndex = 0;
+
+        nameText.text = dialogueData.npcName;
+        //pause movement
+        StartCoroutine(TypeLine());
+
     }
 
-    private void CloseDialogue()
+    private void NextLine()
+    {
+        if (isTyping)
+        {
+            StopAllCoroutines();
+            dialogueText.text = dialogueData.dialogueLines[dialogueIndex];
+            isTyping = false;
+        }
+        else if (dialogueIndex + 1 < dialogueData.dialogueLines.Length)
+        {
+            StartCoroutine(TypeLine());
+        }
+        else
+        {
+            CloseDialogue();
+        }
+    }
+    public void CloseDialogue()
     {
         PauseMenu.isGamePaused = false;
         Cursor.lockState = CursorLockMode.Locked;
@@ -87,7 +117,35 @@ public class DialogueSystem : MonoBehaviour
         //enable player movement & player look & lock cursor
         //disable dialogue UI
         dialogueBackground.SetActive(false);
-        dialogueText.SetActive(false);
-        dialoguePrompt.SetActive(false);
+
+
+        StopAllCoroutines();
+        isDialogueActive = false;
+        dialogueText.text = " ";
+        dialoguePanel.SetActive(false);
+        //unpause game
+    }
+
+    IEnumerator TypeLine()
+    {
+        isTyping = true;
+        dialogueText.SetText("");
+
+        foreach (char letter in dialogueData.dialogueLines[dialogueIndex])
+        {
+            voice.Play();
+            dialogueText.text = dialogueText.text + letter;
+            Debug.Log("Typing line: " + dialogueData.dialogueLines[dialogueIndex]);
+            yield return new WaitForSeconds(dialogueData.autoProgressDelay);
+            
+        }
+
+        isTyping = false;
+        if(dialogueData.autoProgressLines.Length > dialogueIndex && dialogueData.autoProgressLines[dialogueIndex])
+        {
+            voice.Play();
+            yield return new WaitForSeconds(dialogueData.autoProgressDelay);
+            NextLine();
+        }
     }
 }
