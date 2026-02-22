@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NewEmptyCSharpScript
   npcName: Test
   dialogueLines:
-  - This is the first line of test
+  - This is the first line of text
   - this is the second
   autoProgressLines: 0000
   autoProgressDelay: 2

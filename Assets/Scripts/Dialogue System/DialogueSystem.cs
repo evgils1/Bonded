@@ -44,8 +44,8 @@ public class DialogueSystem : MonoBehaviour
                 OpenDialogue();
             }
         }
-        if(playerDetection && isDialogueActive)
-        {
+        if(playerDetection && isDialogueActive && Input.GetMouseButtonDown(0))
+        { 
             NextLine();
         }
     }
@@ -87,22 +87,19 @@ public class DialogueSystem : MonoBehaviour
         dialogueIndex = 0;
 
         nameText.text = dialogueData.npcName;
+        dialogueText.text = dialogueData.dialogueLines[dialogueIndex];
         //pause movement
-        StartCoroutine(TypeLine());
+       // StartCoroutine(TypeLine());
 
     }
 
     private void NextLine()
     {
-        if (isTyping)
+        if (dialogueIndex + 1 < dialogueData.dialogueLines.Length)
         {
-            StopAllCoroutines();
-            dialogueText.text = dialogueData.dialogueLines[dialogueIndex];
-            isTyping = false;
-        }
-        else if (dialogueIndex + 1 < dialogueData.dialogueLines.Length)
-        {
-            StartCoroutine(TypeLine());
+          dialogueIndex++;
+          dialogueText.text = dialogueData.dialogueLines[dialogueIndex];
+            
         }
         else
         {
@@ -126,26 +123,5 @@ public class DialogueSystem : MonoBehaviour
         //unpause game
     }
 
-    IEnumerator TypeLine()
-    {
-        isTyping = true;
-        dialogueText.SetText("");
-
-        foreach (char letter in dialogueData.dialogueLines[dialogueIndex])
-        {
-            voice.Play();
-            dialogueText.text = dialogueText.text + letter;
-            Debug.Log("Typing line: " + dialogueData.dialogueLines[dialogueIndex]);
-            yield return new WaitForSeconds(dialogueData.autoProgressDelay);
-            
-        }
-
-        isTyping = false;
-        if(dialogueData.autoProgressLines.Length > dialogueIndex && dialogueData.autoProgressLines[dialogueIndex])
-        {
-            voice.Play();
-            yield return new WaitForSeconds(dialogueData.autoProgressDelay);
-            NextLine();
-        }
-    }
+   
 }

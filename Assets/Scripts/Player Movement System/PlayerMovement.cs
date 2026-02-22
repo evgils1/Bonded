@@ -9,8 +9,8 @@ public class PlayerMovement : MonoBehaviour
 
     [SerializeField] private Animator animator;
 
-    bool isSprinting;
-    bool sprintingOn;
+    public bool isSprinting;
+
 
     private void Start()
     {
