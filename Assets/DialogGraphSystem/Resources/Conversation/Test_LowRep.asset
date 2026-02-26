@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59c45c6e4622be54698e67e4868db7e5, type: 3}
+  m_Name: Test_LowRep
+  m_EditorClassIdentifier: DialogSystem.Runtime::DialogSystem.Runtime.Models.DialogGraph
+  links:
+  - fromGuid: cc766f7af7ad47e6bf7173ae80ae5bca
+    toGuid: 1d43e492e5ea4486853cde1e11703f9c
+    fromPortIndex: 0
+  - fromGuid: 1d43e492e5ea4486853cde1e11703f9c
+    toGuid: 9c251edc3fae4dcaa68ceb1c7ece50ca
+    fromPortIndex: 0
+  nodes:
+  - {fileID: 6065320043664916453}
+  choiceNodes: []
+  actionNodes: []
+  startGuid: cc766f7af7ad47e6bf7173ae80ae5bca
+  startPosition: {x: -320, y: 80}
+  startInitialized: 1
+  endGuid: 9c251edc3fae4dcaa68ceb1c7ece50ca
+  endPosition: {x: 720, y: 80}
+  endInitialized: 1
+--- !u!114 &6065320043664916453
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55265cca116f3b342880f5f5267e3a6c, type: 3}
+  m_Name: Node_New Node
+  m_EditorClassIdentifier: DialogSystem.Runtime::DialogSystem.Runtime.Models.Nodes.DialogNode
+  GUID: 1d43e492e5ea4486853cde1e11703f9c
+  nodePosition: {x: 71, y: 47}
+  speakerName: Test
+  speakerPortrait: {fileID: 0}
+  questionText: Uh, I don't know you... Come back when I can trust you.
+  dialogAudio: {fileID: 0}
+  displayTime: 0

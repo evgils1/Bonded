@@ -1,3 +1,5 @@
 ﻿<Solution>
   <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="DialogSystem.Editor.csproj" />
+  <Project Path="DialogSystem.Runtime.csproj" />
 </Solution>

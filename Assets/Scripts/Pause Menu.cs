@@ -5,15 +5,8 @@ using UnityEngine.SceneManagement;
 public class PauseMenu : MonoBehaviour
 {
     [SerializeField]
-    private GameObject resumeButton;
-    [SerializeField]
-    private GameObject settingsButton;
-    [SerializeField]
-    private GameObject menuButton;
-    [SerializeField]
-    private GameObject title;
-    [SerializeField]
-    private GameObject background;
+    private GameObject pauseMenu;
+    
 
     public static bool isGamePaused;
 
@@ -21,11 +14,7 @@ public class PauseMenu : MonoBehaviour
     void Start()
     {
         isGamePaused = false;
-        resumeButton.SetActive(false);
-        settingsButton.SetActive(false);
-        menuButton.SetActive(false);
-        title.SetActive(false);
-        background.SetActive(false);
+        pauseMenu.SetActive(false);
     }
     private void Update()
     {
@@ -41,22 +30,14 @@ public class PauseMenu : MonoBehaviour
     public void TriggerPause()
     {
         isGamePaused = true;
-        resumeButton.SetActive(true);
-        settingsButton.SetActive(true);
-        menuButton.SetActive(true);
-        title.SetActive(true);
-        background.SetActive(true);
-
+        pauseMenu.SetActive(true);
     }
 
     public void ResumeGame()
     {
-        resumeButton.SetActive(false);
-        settingsButton.SetActive(false);
-        menuButton.SetActive(false);
-        title.SetActive(false);
+        pauseMenu.SetActive(false);
         isGamePaused = false;
-        background.SetActive(false);
+        
 
     }
 

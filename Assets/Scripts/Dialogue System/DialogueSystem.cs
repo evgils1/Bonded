@@ -2,6 +2,8 @@ using UnityEngine;
 using TMPro;
 using UnityEngine.UI;
 using System.Collections;
+using Unity.VisualScripting;
+using DialogSystem.Runtime.Core;
 
 public class DialogueSystem : MonoBehaviour
 {
@@ -25,6 +27,16 @@ public class DialogueSystem : MonoBehaviour
 
     private int dialogueIndex;
     private bool isTyping, isDialogueActive;
+    private string target;
+
+    [Header("Reputation")]
+    public ReputationManager reputationManager;
+    private int reputationThreshold;
+
+    [Header("Player")]
+    public PlayerMovement playerMovement;
+
+
 
     private void Start()
     {
@@ -32,6 +44,8 @@ public class DialogueSystem : MonoBehaviour
         interactionPrompt.SetActive(false);
         interactionText.SetActive(false);
         dialogueBackground.SetActive(false);
+        reputationThreshold = 20;
+        
 
     }
     private void Update()
@@ -40,24 +54,38 @@ public class DialogueSystem : MonoBehaviour
         {
             if(Input.GetKeyDown(KeyCode.E))
             {
-                Debug.Log("Interacting with NPC");
                 OpenDialogue();
             }
         }
-        if(playerDetection && isDialogueActive && Input.GetMouseButtonDown(0))
+
+
+        //Disable movement once dialogue is active
+        isDialogueActive = isDialogueActive = DialogSystem.Runtime.Core.DialogManager.Instance.IsConversationActive();
+        if (isDialogueActive)
         { 
-            NextLine();
+            Cursor.visible = true;
+            playerMovement.enabled = false;
+            PauseMenu.isGamePaused = true;
+            
         }
+        else
+        { 
+            Cursor.visible = false;
+            playerMovement.enabled = true;
+            PauseMenu.isGamePaused = false;
+           
+        }
+
     }
 
     private void OnTriggerEnter(Collider other)
     {
         if(other.name == "Player")
         { 
-            Debug.Log(interactionPrompt.name);
             playerDetection = true;
             interactionPrompt.SetActive(true);
             interactionText.SetActive(true);
+            target = this.gameObject.transform.parent.name;
         }
     }
 
@@ -74,54 +102,25 @@ public class DialogueSystem : MonoBehaviour
     private void OpenDialogue()
     {
         PauseMenu.isGamePaused = true;
-        Cursor.lockState = CursorLockMode.None;
-        Cursor.visible = true;
-        //disable player movement & player look & unlock cursor
-        //enable dialogue UI
-        dialogueBackground.SetActive(true);
-
         interactionPrompt.SetActive(false);
         interactionText.SetActive(false);
-
-        isDialogueActive = true;
-        dialogueIndex = 0;
-
-        nameText.text = dialogueData.npcName;
-        dialogueText.text = dialogueData.dialogueLines[dialogueIndex];
-        //pause movement
-       // StartCoroutine(TypeLine());
-
-    }
-
-    private void NextLine()
-    {
-        if (dialogueIndex + 1 < dialogueData.dialogueLines.Length)
+        Debug.Log(target);
+        
+        //Find NPC name
+        /* Test = NPC name */
+        if (reputationManager.reputation >= reputationThreshold)
         {
-          dialogueIndex++;
-          dialogueText.text = dialogueData.dialogueLines[dialogueIndex];
+
+            DialogSystem.Runtime.Core.DialogManager.Instance.PlayDialogByID("NewTestGraph", () => Debug.Log("Dialog finished!"));
             
+
         }
         else
         {
-            CloseDialogue();
+            Debug.Log("Low reputation dialog triggered!");
+            DialogSystem.Runtime.Core.DialogManager.Instance.PlayDialogByID(target + "_LowRep", () => Debug.Log("Dialog finished!"));
+
         }
+
     }
-    public void CloseDialogue()
-    {
-        PauseMenu.isGamePaused = false;
-        Cursor.lockState = CursorLockMode.Locked;
-        Cursor.visible = false;
-        //enable player movement & player look & lock cursor
-        //disable dialogue UI
-        dialogueBackground.SetActive(false);
-
-
-        StopAllCoroutines();
-        isDialogueActive = false;
-        dialogueText.text = " ";
-        dialoguePanel.SetActive(false);
-        //unpause game
-    }
-
-   
 }

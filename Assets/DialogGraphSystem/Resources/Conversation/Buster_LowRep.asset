@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-4901650603212603705
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55265cca116f3b342880f5f5267e3a6c, type: 3}
+  m_Name: Node_Message
+  m_EditorClassIdentifier: DialogSystem.Runtime::DialogSystem.Runtime.Models.Nodes.DialogNode
+  GUID: 901675382d3243678e32d9dcd56013d5
+  nodePosition: {x: 304, y: 270}
+  speakerName: Buster
+  speakerPortrait: {fileID: 0}
+  questionText: I don't know you kitty. Get out of here
+  dialogAudio: {fileID: 0}
+  displayTime: 0
+--- !u!114 &-699314050247318126
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55265cca116f3b342880f5f5267e3a6c, type: 3}
+  m_Name: Node_Grawl
+  m_EditorClassIdentifier: DialogSystem.Runtime::DialogSystem.Runtime.Models.Nodes.DialogNode
+  GUID: 1067ad786d9744348eff225d325a8473
+  nodePosition: {x: -189, y: 151}
+  speakerName: Buster
+  speakerPortrait: {fileID: 0}
+  questionText: GGGRRRRRRRR!
+  dialogAudio: {fileID: 0}
+  displayTime: 0
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59c45c6e4622be54698e67e4868db7e5, type: 3}
+  m_Name: Buster_LowRep
+  m_EditorClassIdentifier: DialogSystem.Runtime::DialogSystem.Runtime.Models.DialogGraph
+  links:
+  - fromGuid: 2f09dd98442b457eb253569d15027cef
+    toGuid: 1067ad786d9744348eff225d325a8473
+    fromPortIndex: 0
+  - fromGuid: 1067ad786d9744348eff225d325a8473
+    toGuid: 901675382d3243678e32d9dcd56013d5
+    fromPortIndex: 0
+  - fromGuid: 901675382d3243678e32d9dcd56013d5
+    toGuid: 0d1bd7fd75dd43ae81438c72d727f4ec
+    fromPortIndex: 0
+  nodes:
+  - {fileID: -699314050247318126}
+  - {fileID: -4901650603212603705}
+  choiceNodes: []
+  actionNodes: []
+  startGuid: 2f09dd98442b457eb253569d15027cef
+  startPosition: {x: -320, y: 80}
+  startInitialized: 1
+  endGuid: 0d1bd7fd75dd43ae81438c72d727f4ec
+  endPosition: {x: 720, y: 80}
+  endInitialized: 1

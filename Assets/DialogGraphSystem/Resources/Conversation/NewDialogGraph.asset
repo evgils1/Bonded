@@ -1,0 +1,154 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-7599935726900136428
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55265cca116f3b342880f5f5267e3a6c, type: 3}
+  m_Name: Node_Second Node
+  m_EditorClassIdentifier: DialogSystem.Runtime::DialogSystem.Runtime.Models.Nodes.DialogNode
+  GUID: d69cf1a787b1499d9be0c257b6a468b1
+  nodePosition: {x: 424, y: -94}
+  speakerName: Test
+  speakerPortrait: {fileID: 21300000, guid: a3c9596bdc495e84c9c6dce73e9c5863, type: 3}
+  questionText: this has 5 seconds of display time
+  dialogAudio: {fileID: 0}
+  displayTime: 5
+--- !u!114 &-5435794290109583835
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52acda426e52d1744a92ee97a9757272, type: 3}
+  m_Name: ChoiceNode
+  m_EditorClassIdentifier: DialogSystem.Runtime::DialogSystem.Runtime.Models.Nodes.ChoiceNode
+  GUID: a982beb39a164e9882e9cb6b18cdf950
+  nodePosition: {x: 1193, y: -217}
+  text: 
+  choices:
+  - answerText: Next Piece
+    nextNodeGUID: af57be6364dc4d24a86670a940e7b102
+    onSelected:
+      m_PersistentCalls:
+        m_Calls: []
+    tooltipOrSubLabel: 
+  - answerText: Last piece
+    nextNodeGUID: 6addc1137ce94bae8cadc82e444b08d9
+    onSelected:
+      m_PersistentCalls:
+        m_Calls: []
+    tooltipOrSubLabel: 
+--- !u!114 &-3196611067500220730
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55265cca116f3b342880f5f5267e3a6c, type: 3}
+  m_Name: Node_choice 1
+  m_EditorClassIdentifier: DialogSystem.Runtime::DialogSystem.Runtime.Models.Nodes.DialogNode
+  GUID: af57be6364dc4d24a86670a940e7b102
+  nodePosition: {x: 1452, y: 106}
+  speakerName: 
+  speakerPortrait: {fileID: 0}
+  questionText: This is the dialogue for choice 1 (choice 2 will never see this)
+  dialogAudio: {fileID: 0}
+  displayTime: 0
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59c45c6e4622be54698e67e4868db7e5, type: 3}
+  m_Name: NewDialogGraph
+  m_EditorClassIdentifier: DialogSystem.Runtime::DialogSystem.Runtime.Models.DialogGraph
+  links:
+  - fromGuid: a0bde5df565340bcb17f30e09cee9cc9
+    toGuid: 70568f879ead476294590c81afc2bda8
+    fromPortIndex: 0
+  - fromGuid: a982beb39a164e9882e9cb6b18cdf950
+    toGuid: af57be6364dc4d24a86670a940e7b102
+    fromPortIndex: 0
+  - fromGuid: a982beb39a164e9882e9cb6b18cdf950
+    toGuid: 6addc1137ce94bae8cadc82e444b08d9
+    fromPortIndex: 1
+  - fromGuid: af57be6364dc4d24a86670a940e7b102
+    toGuid: 6addc1137ce94bae8cadc82e444b08d9
+    fromPortIndex: 0
+  - fromGuid: 6addc1137ce94bae8cadc82e444b08d9
+    toGuid: 4a2d7ae2df904f2f800d6a045528044c
+    fromPortIndex: 0
+  - fromGuid: d69cf1a787b1499d9be0c257b6a468b1
+    toGuid: a982beb39a164e9882e9cb6b18cdf950
+    fromPortIndex: 0
+  - fromGuid: 70568f879ead476294590c81afc2bda8
+    toGuid: d69cf1a787b1499d9be0c257b6a468b1
+    fromPortIndex: 0
+  nodes:
+  - {fileID: 8806382163640946263}
+  - {fileID: -3196611067500220730}
+  - {fileID: 2674973933957065982}
+  - {fileID: -7599935726900136428}
+  choiceNodes:
+  - {fileID: -5435794290109583835}
+  actionNodes: []
+  startGuid: a0bde5df565340bcb17f30e09cee9cc9
+  startPosition: {x: -399, y: -32}
+  startInitialized: 1
+  endGuid: 4a2d7ae2df904f2f800d6a045528044c
+  endPosition: {x: 1985, y: 81}
+  endInitialized: 1
+--- !u!114 &2674973933957065982
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55265cca116f3b342880f5f5267e3a6c, type: 3}
+  m_Name: Node_Choice 2
+  m_EditorClassIdentifier: DialogSystem.Runtime::DialogSystem.Runtime.Models.Nodes.DialogNode
+  GUID: 6addc1137ce94bae8cadc82e444b08d9
+  nodePosition: {x: 1705, y: -217}
+  speakerName: 
+  speakerPortrait: {fileID: 0}
+  questionText: This is choice 2! Welcome choice 1, you're late
+  dialogAudio: {fileID: 0}
+  displayTime: 0
+--- !u!114 &8806382163640946263
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55265cca116f3b342880f5f5267e3a6c, type: 3}
+  m_Name: Node_First Node
+  m_EditorClassIdentifier: DialogSystem.Runtime::DialogSystem.Runtime.Models.Nodes.DialogNode
+  GUID: 70568f879ead476294590c81afc2bda8
+  nodePosition: {x: -309, y: 80}
+  speakerName: 
+  speakerPortrait: {fileID: 0}
+  questionText: This is the first node of dialogue
+  dialogAudio: {fileID: 0}
+  displayTime: 0
