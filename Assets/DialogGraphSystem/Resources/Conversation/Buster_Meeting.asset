@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59c45c6e4622be54698e67e4868db7e5, type: 3}
+  m_Name: Buster_Meeting
+  m_EditorClassIdentifier: DialogSystem.Runtime::DialogSystem.Runtime.Models.DialogGraph
+  links:
+  - fromGuid: c2338f35958446ab932bfd640b7d6343
+    toGuid: 0ce4c3bfdd5d4e768325151e9703bf41
+    fromPortIndex: 0
+  - fromGuid: 0ce4c3bfdd5d4e768325151e9703bf41
+    toGuid: 0270d881d09c41abaac0b83f31e900c6
+    fromPortIndex: 0
+  nodes:
+  - {fileID: 1868059657883267373}
+  choiceNodes: []
+  actionNodes: []
+  startGuid: c2338f35958446ab932bfd640b7d6343
+  startPosition: {x: -320, y: 80}
+  startInitialized: 1
+  endGuid: 0270d881d09c41abaac0b83f31e900c6
+  endPosition: {x: 720, y: 80}
+  endInitialized: 1
+--- !u!114 &1868059657883267373
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55265cca116f3b342880f5f5267e3a6c, type: 3}
+  m_Name: Node_Node 1
+  m_EditorClassIdentifier: DialogSystem.Runtime::DialogSystem.Runtime.Models.Nodes.DialogNode
+  GUID: 0ce4c3bfdd5d4e768325151e9703bf41
+  nodePosition: {x: -124, y: 80}
+  speakerName: 'Buster:'
+  speakerPortrait: {fileID: 0}
+  questionText: Oh, hey kitty!
+  dialogAudio: {fileID: 0}
+  displayTime: 0

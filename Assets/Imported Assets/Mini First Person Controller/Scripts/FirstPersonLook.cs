@@ -58,8 +58,7 @@ public class FirstPersonLook : MonoBehaviour
             character.localRotation = Quaternion.AngleAxis(velocity.x, Vector3.up);
         }
         //if game is paused nothing should be done
-       // Cursor.visible = true;
-        //Cursor.lockState = CursorLockMode.None;
+
     }
     public void ResumeGame()
     {

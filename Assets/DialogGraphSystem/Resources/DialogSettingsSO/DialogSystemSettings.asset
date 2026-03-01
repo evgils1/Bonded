@@ -60,7 +60,7 @@ MonoBehaviour:
   outlineThickness: 2
   animateSelected: 1
   animatePulseScale: 1.05
-  animatePulseSpeed: 1.024
+  animatePulseSpeed: 0.849
   showKeyHints: 1
   enableKeyboardConfirmKey: 1
   keyboardConfirmLetter: F

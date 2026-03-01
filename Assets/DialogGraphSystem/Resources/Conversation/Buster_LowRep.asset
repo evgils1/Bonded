@@ -13,12 +13,40 @@ MonoBehaviour:
   m_Name: Node_Message
   m_EditorClassIdentifier: DialogSystem.Runtime::DialogSystem.Runtime.Models.Nodes.DialogNode
   GUID: 901675382d3243678e32d9dcd56013d5
-  nodePosition: {x: 304, y: 270}
+  nodePosition: {x: -389, y: 537}
   speakerName: Buster
   speakerPortrait: {fileID: 0}
   questionText: I don't know you kitty. Get out of here
   dialogAudio: {fileID: 0}
   displayTime: 0
+--- !u!114 &-1927982959304782662
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52acda426e52d1744a92ee97a9757272, type: 3}
+  m_Name: ChoiceNode
+  m_EditorClassIdentifier: DialogSystem.Runtime::DialogSystem.Runtime.Models.Nodes.ChoiceNode
+  GUID: d05d651932764a869e05f30045cc3cce
+  nodePosition: {x: -3, y: 128}
+  text: 
+  choices:
+  - answerText: Leave
+    nextNodeGUID: 0d1bd7fd75dd43ae81438c72d727f4ec
+    onSelected:
+      m_PersistentCalls:
+        m_Calls: []
+    tooltipOrSubLabel: 
+  - answerText: Try and make friends
+    nextNodeGUID: cc403742980041988361729a20439d03
+    onSelected:
+      m_PersistentCalls:
+        m_Calls: []
+    tooltipOrSubLabel: 
 --- !u!114 &-699314050247318126
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -32,7 +60,7 @@ MonoBehaviour:
   m_Name: Node_Grawl
   m_EditorClassIdentifier: DialogSystem.Runtime::DialogSystem.Runtime.Models.Nodes.DialogNode
   GUID: 1067ad786d9744348eff225d325a8473
-  nodePosition: {x: -189, y: 151}
+  nodePosition: {x: -541, y: 197}
   speakerName: Buster
   speakerPortrait: {fileID: 0}
   questionText: GGGRRRRRRRR!
@@ -58,12 +86,23 @@ MonoBehaviour:
     toGuid: 901675382d3243678e32d9dcd56013d5
     fromPortIndex: 0
   - fromGuid: 901675382d3243678e32d9dcd56013d5
+    toGuid: d05d651932764a869e05f30045cc3cce
+    fromPortIndex: 0
+  - fromGuid: d05d651932764a869e05f30045cc3cce
+    toGuid: cc403742980041988361729a20439d03
+    fromPortIndex: 1
+  - fromGuid: d05d651932764a869e05f30045cc3cce
+    toGuid: 0d1bd7fd75dd43ae81438c72d727f4ec
+    fromPortIndex: 0
+  - fromGuid: cc403742980041988361729a20439d03
     toGuid: 0d1bd7fd75dd43ae81438c72d727f4ec
     fromPortIndex: 0
   nodes:
   - {fileID: -699314050247318126}
   - {fileID: -4901650603212603705}
-  choiceNodes: []
+  - {fileID: 7917780106426622730}
+  choiceNodes:
+  - {fileID: -1927982959304782662}
   actionNodes: []
   startGuid: 2f09dd98442b457eb253569d15027cef
   startPosition: {x: -320, y: 80}
@@ -71,3 +110,22 @@ MonoBehaviour:
   endGuid: 0d1bd7fd75dd43ae81438c72d727f4ec
   endPosition: {x: 720, y: 80}
   endInitialized: 1
+--- !u!114 &7917780106426622730
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55265cca116f3b342880f5f5267e3a6c, type: 3}
+  m_Name: Node_Give in
+  m_EditorClassIdentifier: DialogSystem.Runtime::DialogSystem.Runtime.Models.Nodes.DialogNode
+  GUID: cc403742980041988361729a20439d03
+  nodePosition: {x: 477, y: 316}
+  speakerName: Buster
+  speakerPortrait: {fileID: 0}
+  questionText: Fine. You can stay Kitty
+  dialogAudio: {fileID: 0}
+  displayTime: 0

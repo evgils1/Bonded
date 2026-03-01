@@ -30,12 +30,16 @@ public class PauseMenu : MonoBehaviour
     public void TriggerPause()
     {
         isGamePaused = true;
+        Cursor.visible = true;
+        Cursor.lockState = CursorLockMode.None;
         pauseMenu.SetActive(true);
     }
 
     public void ResumeGame()
     {
         pauseMenu.SetActive(false);
+        Cursor.visible = false;
+        Cursor.lockState = CursorLockMode.Locked;
         isGamePaused = false;
         
 

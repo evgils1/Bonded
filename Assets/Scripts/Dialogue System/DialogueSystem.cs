@@ -110,8 +110,8 @@ public class DialogueSystem : MonoBehaviour
         /* Test = NPC name */
         if (reputationManager.reputation >= reputationThreshold)
         {
-
-            DialogSystem.Runtime.Core.DialogManager.Instance.PlayDialogByID("NewTestGraph", () => Debug.Log("Dialog finished!"));
+            Debug.Log(target + "_Meeting dialog triggered!");
+            DialogSystem.Runtime.Core.DialogManager.Instance.PlayDialogByID(target + "_Meeting", () => Debug.Log("Dialog finished!"));
             
 
         }
