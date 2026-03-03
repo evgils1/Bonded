@@ -35,6 +35,7 @@ public class DialogueSystem : MonoBehaviour
 
     [Header("Player")]
     public PlayerMovement playerMovement;
+    public FirstPersonLook firstPersonLook;
 
 
 
@@ -65,14 +66,16 @@ public class DialogueSystem : MonoBehaviour
         { 
             Cursor.visible = true;
             playerMovement.enabled = false;
-            PauseMenu.isGamePaused = true;
+            firstPersonLook.enabled = false;
+
             
         }
         else
         { 
             Cursor.visible = false;
             playerMovement.enabled = true;
-            PauseMenu.isGamePaused = false;
+            firstPersonLook.enabled =  true;
+
            
         }
 
@@ -101,7 +104,7 @@ public class DialogueSystem : MonoBehaviour
 
     private void OpenDialogue()
     {
-        PauseMenu.isGamePaused = true;
+        
         interactionPrompt.SetActive(false);
         interactionText.SetActive(false);
         Debug.Log(target);

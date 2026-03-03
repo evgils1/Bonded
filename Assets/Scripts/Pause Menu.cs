@@ -13,23 +13,25 @@ public class PauseMenu : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        isGamePaused = false;
         pauseMenu.SetActive(false);
     }
     private void Update()
     {
+       // Debug.Log(isGamePaused);
         if (Input.GetKeyDown(KeyCode.Escape) && isGamePaused == false)
         {
+            isGamePaused = true;
             TriggerPause();
         }
         else if (Input.GetKeyDown(KeyCode.Escape) && isGamePaused == true)
         {
+            Debug.Log("Game unpaused through esc");
             ResumeGame();
         }
     }
     public void TriggerPause()
     {
-        isGamePaused = true;
+
         Cursor.visible = true;
         Cursor.lockState = CursorLockMode.None;
         pauseMenu.SetActive(true);
