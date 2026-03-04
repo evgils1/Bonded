@@ -1,5 +1,5 @@
 ﻿using UnityEngine;
-
+/*
 namespace UnityTemplateProjects
 {
     public class SimpleCameraController : MonoBehaviour
@@ -166,4 +166,4 @@ namespace UnityTemplateProjects
         }
     }
 
-}
+}*/

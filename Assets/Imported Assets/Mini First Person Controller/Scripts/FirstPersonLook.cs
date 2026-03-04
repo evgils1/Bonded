@@ -30,11 +30,15 @@ public class FirstPersonLook : MonoBehaviour
     void Update()
     {
 
-        if (Input.GetKeyDown(KeyCode.Escape))
+        if (Input.GetKeyDown(KeyCode.Escape) && PauseMenu.isGamePaused == false)
         {
             gameObject.GetComponentInParent<PlayerMovement>().enabled = false;
             Cursor.visible = true;
             Cursor.lockState = CursorLockMode.None;
+        }
+        else if (Input.GetKeyDown(KeyCode.Escape) && PauseMenu.isGamePaused == true)
+         {
+            ResumeGame();
         }
         else
         {

@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-
+/*
 namespace CharacterScript
 {
     [RequireComponent(typeof(CharacterController))]
@@ -75,4 +75,4 @@ namespace CharacterScript
             }
         }
     }
-}
+}*/

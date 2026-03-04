@@ -62,7 +62,7 @@ public class DialogueSystem : MonoBehaviour
 
         //Disable movement once dialogue is active
         isDialogueActive = isDialogueActive = DialogSystem.Runtime.Core.DialogManager.Instance.IsConversationActive();
-        if (isDialogueActive)
+      /*  if (isDialogueActive)
         { 
             Cursor.visible = true;
             playerMovement.enabled = false;
@@ -77,7 +77,7 @@ public class DialogueSystem : MonoBehaviour
             firstPersonLook.enabled =  true;
 
            
-        }
+        }*/
 
     }
 

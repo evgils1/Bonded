@@ -145,10 +145,10 @@ MonoBehaviour:
   - {fileID: 424325104167319793}
   - {fileID: 89182303029969361}
   startGuid: Start
-  startPosition: {x: -1233.6, y: 87.200005}
+  startPosition: {x: -1234, y: 87}
   startInitialized: 1
   endGuid: End
-  endPosition: {x: 2708.8, y: 142.4}
+  endPosition: {x: 2709, y: 142}
   endInitialized: 1
 --- !u!114 &89182303029969361
 MonoBehaviour:
@@ -181,7 +181,7 @@ MonoBehaviour:
   m_Name: ActionNode
   m_EditorClassIdentifier: 
   GUID: ed4ddb28d36141349c8e60d287a37996
-  nodePosition: {x: -576.8, y: 43.199997}
+  nodePosition: {x: -621, y: -270}
   actionId: Countup
   payloadJson: 
   waitForCompletion: 1
@@ -199,7 +199,7 @@ MonoBehaviour:
   m_Name: ActionNode
   m_EditorClassIdentifier: 
   GUID: 1d353c0f428243e989f727ef0a61b338
-  nodePosition: {x: 191.2, y: 43.199997}
+  nodePosition: {x: 160, y: 236}
   actionId: Toggle_sprite
   payloadJson: '{"status": true}'
   waitForCompletion: 0
