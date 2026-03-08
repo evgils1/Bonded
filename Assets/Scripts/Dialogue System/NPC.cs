@@ -1,77 +1,102 @@
+using System.Collections;
 using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class NPC : MonoBehaviour
 {
     public NPCDialogue dialogueData;
     public GameObject dialoguePanel;
-    public TMP_Text dialogueText;
-    //public Image npcPortrait;
+    public TMP_Text dialogueText, nameText;
+
 
     private int dialogueIndex;
     private bool isTyping, isDialogueActive;
+    private bool gamePaused;
 
-    /*caninteract method:
-     *      return !isDialogueActive;
-     * interact method:
-     *  if (dialogeData == null || gamepaused && !isDialogueActive) return;
-     *  
-     *  if(isDialogueActive)
-     *  {
-     *      NextLine();
-     *  }
-     *  else
-     *  {
-     *      StartDialogue();
-     *  }
-     *  
-     *  start dialogue method:
-     *      isDialogueActive = true;
-     *      dialogueIndex = 0;
-     *      
-     *      nameText.setText(dialogueData.npcName);
-     *      
-     *      dialoguePanel.SetActive(true);
-     *      pausegame
-     *      
-     *      StartCoroutine(TypeLine());
-     *      
-     * next line method:
-     *      if(isTyping){
-     *          StopAllCoroutines();
-     *          dialogueText.text = dialogueData.dialogueLines[dialogueIndex];
-     *          isTyping = false;
-     *      }
-     *      else if(dialogueIndex + 1 < dialogueData.dialogueLines.length)
-     *      {
-     *          StartCoroutine(TypeLine());
-     *      }
-     *      else{
-     *          EndDialogue();  
-     *      }
-     *          
-*      COROUTINE TypeLine(){
-    *      IEnumerator TypeLine(){
-    *      istypeing = true;
-    *      dialogueText.text = "";
-    *      
-    *      foreach(char letter in dialogueData.dialogueLines[dialogueIndex]){
-        *      dialogueText.text += letter;
-        *      yield return new WaitForSeconds(dialogueData.typingSpeed);
-    *      }
-    *      
-        *      istypeing = false;
-        *      if(dialogueData.autoProgressLines.length > dialogueIndex && dialogueData.autoProgressLines[dialogueIndex])
-        *      {
-        *          yield return new WaitForSeconds(dialogueData.autoProgressDelay);
-        *          NextLine();
-        *       }
-     *          
-     *End Dialogue method:
-     *  StopAllCoroutines();
-     *  isDialogueActive = false;
-     *  dialogueText.text = "";
-     *  dialoguePanel.SetActive(false);
-     *  unpause game
-     *  */
+
+
+    private void Update()
+    {
+        if(isDialogueActive && !isTyping && Input.GetKeyDown(KeyCode.Return))
+        {
+            NextLine();
+        }
+    }
+    public bool CanInteract() {
+        return !isDialogueActive;
+    }
+    public void Interact()
+    {
+        if (dialogueData == null || PauseMenu.isGamePaused && !isDialogueActive) return;
+
+        if (isDialogueActive)
+        {
+            NextLine();
+        }
+        else
+        {
+            StartDialogue();
+        }
+    }
+
+    public void StartDialogue()
+    {
+        isDialogueActive = true;
+        dialogueIndex = 0;
+        Debug.Log("Starting dialogue with " + dialogueData.npcName);
+        nameText.text = dialogueData.npcName;
+
+        dialoguePanel.SetActive(true);
+        dialogueText.gameObject.SetActive(true);
+        //pausegame
+
+        StartCoroutine(TypeLine());
+    }
+    IEnumerator TypeLine() 
+    {
+        isTyping = true;
+        dialogueText.SetText("");
+
+        foreach (char letter in dialogueData.dialogueLines[dialogueIndex])
+        {
+            dialogueText.text += letter;
+            yield return new WaitForSeconds(dialogueData.typingSpeed);
+        }
+        dialogueIndex++;
+        isTyping = false;
+        if (dialogueData.autoProgressLines.Length > dialogueIndex && dialogueData.autoProgressLines[dialogueIndex])
+        {
+            yield return new WaitForSeconds(dialogueData.autoProgressDelay);
+            NextLine();
+        }
+     }
+
+    public void NextLine()
+    {
+        if (isTyping) {
+            StopAllCoroutines();
+            dialogueText.SetText(dialogueData.dialogueLines[dialogueIndex]);
+            isTyping = false;
+        }
+        else if (dialogueIndex < dialogueData.dialogueLines.Length)
+        {
+            StartCoroutine(TypeLine());
+        }
+        else 
+        {
+            EndDialogue();
+        }
+
+
+    }
+    public void EndDialogue()
+    {
+        StopAllCoroutines();
+        isDialogueActive = false;
+        dialogueText.SetText("");
+        dialoguePanel.SetActive(false);
+        //unpause game
+    }
+
 }

@@ -1,129 +1,92 @@
 using UnityEngine;
-using TMPro;
-using UnityEngine.UI;
-using System.Collections;
-using Unity.VisualScripting;
-using DialogSystem.Runtime.Core;
 
 public class DialogueSystem : MonoBehaviour
 {
     bool playerDetection = false;
     [Header("Interaction Prompt")]
     [SerializeField] private GameObject interactionPrompt;
-    [SerializeField] private GameObject interactionText;
     [SerializeField] PauseMenu pauseMenu;
 
 
     [Header("Dialogue UI")]
     [SerializeField] private GameObject dialogueBackground;
+    [SerializeField] private GameObject dialogueText;
+    [SerializeField] private GameObject dialoguePrompt;
+
+
     private static bool isGamePaused;
+    private NPC NPCScript;
 
-
-    public NPCDialogue dialogueData;
-    public GameObject dialoguePanel;
-    public TMP_Text dialogueText, nameText;
-    public Image npcPortrait;
-    private AudioSource voice;
-
-    private int dialogueIndex;
-    private bool isTyping, isDialogueActive;
-    private string target;
-
-    [Header("Reputation")]
-    public ReputationManager reputationManager;
-    private int reputationThreshold;
-
-    [Header("Player")]
-    public PlayerMovement playerMovement;
-    public FirstPersonLook firstPersonLook;
 
 
 
     private void Start()
     {
-        voice = GetComponent<AudioSource>();
         interactionPrompt.SetActive(false);
-        interactionText.SetActive(false);
         dialogueBackground.SetActive(false);
-        reputationThreshold = 20;
-        
+        dialogueText.SetActive(false);
+        dialoguePrompt.SetActive(false);
 
     }
     private void Update()
     {
-        if(playerDetection && !isDialogueActive)
+        if (playerDetection)
         {
-            if(Input.GetKeyDown(KeyCode.E))
+            if (Input.GetKeyDown(KeyCode.E))
             {
-                OpenDialogue();
+                Debug.Log("Interacting with NPC");
+                // Here you would trigger your dialogue system, such as opening a dialogue UI or starting a conversation.
+                NPCScript.Interact();
             }
-        }
-
-
-        //Disable movement once dialogue is active
-        isDialogueActive = isDialogueActive = DialogSystem.Runtime.Core.DialogManager.Instance.IsConversationActive();
-      /*  if (isDialogueActive)
-        { 
-            Cursor.visible = true;
-            playerMovement.enabled = false;
-            firstPersonLook.enabled = false;
-
             
         }
-        else
-        { 
-            Cursor.visible = false;
-            playerMovement.enabled = true;
-            firstPersonLook.enabled =  true;
-
-           
-        }*/
-
     }
 
     private void OnTriggerEnter(Collider other)
     {
-        if(other.name == "Player")
-        { 
+        if (other.name == "Player")
+        {
+            Debug.Log(interactionPrompt.name);
             playerDetection = true;
             interactionPrompt.SetActive(true);
-            interactionText.SetActive(true);
-            target = this.gameObject.transform.parent.name;
+            NPCScript = this.transform.parent.GetComponent<NPC>();
+            Debug.Log("Player detected");
         }
     }
 
     private void OnTriggerExit(Collider other)
-        {
-            if(other.name == "Player")
-            {
-                playerDetection = false;
-                interactionPrompt.SetActive(false);
-                interactionText.SetActive(false);
-            }
-    }
-
-    private void OpenDialogue()
     {
-        
+        if (other.name == "Player")
+        {
+            playerDetection = false;
+            interactionPrompt.SetActive(false);
+            Debug.Log("Player left");
+        }
+    }
+
+    /*private void OpenDialogue()
+    {
+        PauseMenu.isGamePaused = true;
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
+        //disable player movement & player look & unlock cursor
+        //enable dialogue UI
+        dialogueBackground.SetActive(true);
+        dialogueText.SetActive(true);
+        dialoguePrompt.SetActive(true);
         interactionPrompt.SetActive(false);
-        interactionText.SetActive(false);
-        Debug.Log(target);
-        
-        //Find NPC name
-        /* Test = NPC name */
-        if (reputationManager.reputation >= reputationThreshold)
-        {
-            Debug.Log(target + "_Meeting dialog triggered!");
-            DialogSystem.Runtime.Core.DialogManager.Instance.PlayDialogByID(target + "_Meeting", () => Debug.Log("Dialog finished!"));
-            
-
-        }
-        else
-        {
-            Debug.Log("Low reputation dialog triggered!");
-            DialogSystem.Runtime.Core.DialogManager.Instance.PlayDialogByID(target + "_LowRep", () => Debug.Log("Dialog finished!"));
-
-        }
 
     }
+
+    private void CloseDialogue()
+    {
+        PauseMenu.isGamePaused = false;
+        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false;
+        //enable player movement & player look & lock cursor
+        //disable dialogue UI
+        dialogueBackground.SetActive(false);
+        dialogueText.SetActive(false);
+        dialoguePrompt.SetActive(false);
+    }*/
 }
