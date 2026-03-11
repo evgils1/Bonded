@@ -14,6 +14,11 @@ public class PauseMenu : MonoBehaviour
     [SerializeField] private GameObject journal;
     [SerializeField] private GameObject settings;
 
+    [Header("Movement Scripts")]
+    [SerializeField] private PlayerMovement playerMovement;
+    [SerializeField] private FirstPersonLook playerLook;
+    [SerializeField] private Jump jump;
+
 
     public static bool isGamePaused;
 
@@ -21,11 +26,12 @@ public class PauseMenu : MonoBehaviour
     void Start()
     {
         pauseMenu.SetActive(false);
+
     }
     private void Update()
     {
-       // Debug.Log(isGamePaused);
-        if (Input.GetKeyDown(KeyCode.Escape) && isGamePaused == false)
+        // Debug.Log(isGamePaused);
+        if (Input.GetKeyDown(KeyCode.Escape) && isGamePaused == false )
         {
             isGamePaused = true;
             TriggerPause();
@@ -33,6 +39,7 @@ public class PauseMenu : MonoBehaviour
         else if (Input.GetKeyDown(KeyCode.Escape) && isGamePaused == true)
         {
             Debug.Log("Game unpaused through esc");
+            isGamePaused=false;
             ResumeGame();
         }
     }
@@ -41,17 +48,22 @@ public class PauseMenu : MonoBehaviour
 
         Cursor.visible = true;
         Cursor.lockState = CursorLockMode.None;
+        playerLook.enabled = false;
+        playerMovement.enabled = false;
+        jump.enabled = false;
         pauseMenu.SetActive(true);
     }
 
     public void ResumeGame()
     {
-        pauseMenu.SetActive(false);
+        playerLook.enabled = true;
+        playerMovement.enabled = true;
+        jump.enabled = true;
         Cursor.visible = false;
         Cursor.lockState = CursorLockMode.Locked;
         isGamePaused = false;
-        
 
+        pauseMenu.SetActive(false);
     }
 
     public void MainMenu()
@@ -101,4 +113,6 @@ public class PauseMenu : MonoBehaviour
     {
         return isGamePaused;
     }
+
+   
 }

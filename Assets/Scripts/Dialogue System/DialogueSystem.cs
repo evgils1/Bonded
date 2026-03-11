@@ -13,9 +13,8 @@ public class DialogueSystem : MonoBehaviour
     [SerializeField] private GameObject dialogueText;
     [SerializeField] private GameObject dialoguePrompt;
 
-
-    private static bool isGamePaused;
-    private NPC NPCScript;
+    [HideInInspector]
+    public NPC NPCScript;
 
 
 
@@ -34,8 +33,7 @@ public class DialogueSystem : MonoBehaviour
         {
             if (Input.GetKeyDown(KeyCode.E))
             {
-                Debug.Log("Interacting with NPC");
-                // Here you would trigger your dialogue system, such as opening a dialogue UI or starting a conversation.
+                interactionPrompt.SetActive(false);
                 NPCScript.Interact();
             }
             
@@ -46,11 +44,9 @@ public class DialogueSystem : MonoBehaviour
     {
         if (other.name == "Player")
         {
-            Debug.Log(interactionPrompt.name);
             playerDetection = true;
             interactionPrompt.SetActive(true);
             NPCScript = this.transform.parent.GetComponent<NPC>();
-            Debug.Log("Player detected");
         }
     }
 
@@ -60,33 +56,7 @@ public class DialogueSystem : MonoBehaviour
         {
             playerDetection = false;
             interactionPrompt.SetActive(false);
-            Debug.Log("Player left");
         }
     }
 
-    /*private void OpenDialogue()
-    {
-        PauseMenu.isGamePaused = true;
-        Cursor.lockState = CursorLockMode.None;
-        Cursor.visible = true;
-        //disable player movement & player look & unlock cursor
-        //enable dialogue UI
-        dialogueBackground.SetActive(true);
-        dialogueText.SetActive(true);
-        dialoguePrompt.SetActive(true);
-        interactionPrompt.SetActive(false);
-
-    }
-
-    private void CloseDialogue()
-    {
-        PauseMenu.isGamePaused = false;
-        Cursor.lockState = CursorLockMode.Locked;
-        Cursor.visible = false;
-        //enable player movement & player look & lock cursor
-        //disable dialogue UI
-        dialogueBackground.SetActive(false);
-        dialogueText.SetActive(false);
-        dialoguePrompt.SetActive(false);
-    }*/
 }

@@ -15,9 +15,27 @@ MonoBehaviour:
   npcName: Buster
   dialogueLines:
   - Hey kitty
-  - Bye Kitty
-  autoProgressLines: 0100
-  autoProgressDelay: 1.5
+  - Can I help you?
+  - Q:Can I help you?
+  - Go check out that weird sounding tree
+  - Good luck Kitty
+  - Good luck Kitty
+  - Right well then scram!
+  - Have you fixed that tree yet?
+  - Thanks for that
+  autoProgressLines: 010100010000000000
+  endDialogueLines: 000000000001010101
+  autoProgressDelay: 0.75
   typingSpeed: 0.05
   voiceSound: {fileID: 0}
   voicePitch: 1
+  dialogueChoices:
+  - dialogueIndex: 2
+    choices:
+    - I've lost my friend
+    - Uhh, I don't know if I can trust you...
+    nextDialogueIndexes: 0300000006000000
+    givesQuest: 0100
+  questInProgressIndex: 7
+  questCompletedIndex: 8
+  quest: {fileID: 11400000, guid: e4ededf58c4a68f4a9b18335d74ea5d8, type: 2}

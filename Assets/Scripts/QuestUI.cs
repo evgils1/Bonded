@@ -13,15 +13,15 @@ public class QuestUI : MonoBehaviour
 
     public Quest testQuest;
     public int testQuestamount;
-    private List<QuestProgress> testQuests = new();
+   // private List<QuestProgress> testQuests = new();
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        for (int i = 0; i < testQuestamount; i++)
+       /* for (int i = 0; i < testQuestamount; i++)
         {
             testQuests.Add(new QuestProgress(testQuest));
-        }
+        }*/
 
         UpdateQuestUI();
     }
@@ -34,7 +34,7 @@ public class QuestUI : MonoBehaviour
             Destroy(child.gameObject);
         }
 
-        foreach (var quest in testQuests)
+        foreach (var quest in QuestController.Instance.activeQuests)
         {
             GameObject entry = Instantiate(questEntryPrefab, questListContent);
             TMP_Text questNameText = entry.transform.Find("QuestName").GetComponent<TMP_Text>();
