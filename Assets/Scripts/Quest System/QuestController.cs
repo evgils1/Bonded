@@ -1,6 +1,7 @@
 using Unity.Multiplayer.Center.Common;
 using UnityEngine;
 using System.Collections.Generic;
+using UnityEditor.SceneManagement;
 
 public class QuestController : MonoBehaviour
 {
@@ -9,6 +10,8 @@ public class QuestController : MonoBehaviour
     public List<QuestProgress> activeQuests = new();
 
     private QuestUI questUI;
+
+    private List<string> handinQuestIDs = new();
 
     private void Awake()
     {

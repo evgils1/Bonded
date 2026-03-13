@@ -14,6 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NPCDialogue
   npcName: Buster
   dialogueLines:
+  - Uhh,
+  - I don't know you
+  - Come back when I can trust you.
   - Hey kitty
   - Can I help you?
   - Q:Can I help you?
@@ -24,18 +27,19 @@ MonoBehaviour:
   - Have you fixed that tree yet?
   - Thanks for that
   autoProgressLines: 010100010000000000
-  endDialogueLines: 000000000001010101
+  endDialogueLines: 000001000000000001010101
   autoProgressDelay: 0.75
   typingSpeed: 0.05
   voiceSound: {fileID: 0}
   voicePitch: 1
   dialogueChoices:
-  - dialogueIndex: 2
+  - dialogueIndex: 5
     choices:
     - I've lost my friend
     - Uhh, I don't know if I can trust you...
-    nextDialogueIndexes: 0300000006000000
+    nextDialogueIndexes: 0600000009000000
     givesQuest: 0100
-  questInProgressIndex: 7
-  questCompletedIndex: 8
+  questInProgressIndex: 10
+  questCompletedIndex: 11
   quest: {fileID: 11400000, guid: e4ededf58c4a68f4a9b18335d74ea5d8, type: 2}
+  reputationThreshold: 15

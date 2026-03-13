@@ -10,7 +10,6 @@ public class PauseMenu : MonoBehaviour
     private GameObject pauseMenu;
     [Header("Pages")]
     [SerializeField] private GameObject mapView;
-    [SerializeField] private GameObject inventory;
     [SerializeField] private GameObject journal;
     [SerializeField] private GameObject settings;
 
@@ -78,10 +77,6 @@ public class PauseMenu : MonoBehaviour
         mapView.SetActive(true);
 
     }
-    public void OpenInventory()
-    {
-        inventory.SetActive(true);
-    }
     public void OpenJournal() 
     {
         journal.SetActive(true);
@@ -96,10 +91,7 @@ public class PauseMenu : MonoBehaviour
     {
         mapView.SetActive(false);
     }
-    public void CloseInventory()
-    {
-        inventory.SetActive(false);
-    }
+    
     public void CloseJournal()
     {
         journal.SetActive(false);

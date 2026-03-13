@@ -17,10 +17,16 @@ public class NPC : MonoBehaviour
     private enum QuestState { notStarted, inProgress, completed }
     private QuestState questState = QuestState.notStarted;
 
+    private ReputationManager reputationManager;
+    private GameObject player;
+
     private void Start()
     {
-        dialogueUI =DialogueController.Instance;
+        dialogueUI = DialogueController.Instance;
         isDialogueActive = false;
+        
+        player = GameObject.Find("Player");
+        reputationManager = player.GetComponent<ReputationManager>();
     }
 
     private void Update()
@@ -53,10 +59,16 @@ public class NPC : MonoBehaviour
         //sync quest data
         SyncQuestState();
 
+        Debug.Log(reputationManager.currentReputation + " vs " + dialogueData.reputationThreshold);
+
         //set dialogue based on quest
-        if (questState == QuestState.notStarted)
+        if (reputationManager.currentReputation < dialogueData.reputationThreshold)
         {
             dialogueIndex = 0;
+        }
+        else if (questState == QuestState.notStarted)
+        {
+            dialogueIndex = 3;
         }
         else if (questState == QuestState.inProgress)
         {

@@ -12,7 +12,7 @@ public class ReputationManager : MonoBehaviour
     [HideInInspector]
     public float reputationChangeRate;
 
-    private float currentReputation;
+    public float currentReputation;
 
     private void Start()
     {

@@ -22,7 +22,7 @@ public class NPCDialogue : ScriptableObject
     public int questCompletedIndex; //what is said when quest is completed
     public Quest quest; //quest NPC gives
 
-
+    public int reputationThreshold; //reputation needed for dialogue to change
 }
 
 
