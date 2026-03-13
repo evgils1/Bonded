@@ -55,6 +55,7 @@ namespace CameraDoorScript
         {
             open = false;
             target.transform.rotation = closeRotation;
+            Debug.Log(target.transform.rotation);
             closeSound.Play();
         }
         private void OnTriggerEnter(Collider other)
