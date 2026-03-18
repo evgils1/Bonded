@@ -9,6 +9,7 @@ public class Quest : ScriptableObject
     public string questID;
     public string questName;
     public string description;
+    public int repReward;
     public List<QuestObjective> objectives;
 
     private void OnValidate()

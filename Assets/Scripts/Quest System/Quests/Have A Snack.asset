@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e360eeb2361233941a9fd66642bc9d40, type: 3}
+  m_Name: Have A Snack
+  m_EditorClassIdentifier: Assembly-CSharp::Quest
+  questID: a56e6eea-7dfd-4992-a628-065219f8c064
+  questName: Have A Snack
+  description: Have a Snack
+  repReward: 1
+  objectives:
+  - objectiveID: Food
+    description: Steal food from the kitchen
+    type: 0
+    requiredAmount: 3
+    currentAmount: 0

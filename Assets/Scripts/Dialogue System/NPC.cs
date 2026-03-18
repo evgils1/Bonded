@@ -33,7 +33,6 @@ public class NPC : MonoBehaviour
     {
         if(isDialogueActive && !isTyping && Input.GetKeyDown(KeyCode.Space))
         {
-            Debug.Log("Space pressed, advancing dialogue" + dialogueIndex);
             NextLine();
         }
     }
@@ -59,25 +58,10 @@ public class NPC : MonoBehaviour
         //sync quest data
         SyncQuestState();
 
-        Debug.Log(reputationManager.currentReputation + " vs " + dialogueData.reputationThreshold);
-
-        //set dialogue based on quest
-        if (reputationManager.currentReputation < dialogueData.reputationThreshold)
-        {
-            dialogueIndex = 0;
-        }
-        else if (questState == QuestState.notStarted)
-        {
-            dialogueIndex = 3;
-        }
-        else if (questState == QuestState.inProgress)
-        {
-            dialogueIndex = dialogueData.questInProgressIndex;
-        }
-        else if (questState == QuestState.completed)
-        {
-            dialogueIndex = dialogueData.questCompletedIndex;
-        }
+        
+        
+        dialogueIndex = 0;
+       
 
         isDialogueActive = true;
 
@@ -132,7 +116,7 @@ public class NPC : MonoBehaviour
 
         dialogueIndex++;
         //check endDialogueLines
-        if(/*dialogueData.endDialogueLines.Length > dialogueIndex &&*/ dialogueData.endDialogueLines[dialogueIndex] == true)
+        if(dialogueData.endDialogueLines.Length > dialogueIndex && dialogueData.endDialogueLines[dialogueIndex] == true)
         {
             EndDialogue();
             Debug.Log("Dialogue ended at line index: " + dialogueIndex);
