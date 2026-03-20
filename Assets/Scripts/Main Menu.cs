@@ -1,15 +1,31 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
+using System.IO;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
 public class MainMenu : MonoBehaviour
 {
-    public void PlayGame()
-    {
-        SceneManager.LoadScene("Outside Town"); // Opens Game Scene
-    }
+    public Button loadButton;
+    public GameObject loadShadow;
 
+    //disable load game if no SaveData.Json exists.
+    private string saveFile;
+
+    public void Awake()
+    {
+        saveFile = Application.persistentDataPath+ @"\saveData.json";
+        bool exists = File.Exists(saveFile);
+        if (!exists)
+        {
+           loadButton.gameObject.SetActive(false);
+            loadShadow.SetActive(false);    
+            
+        }
+
+    }
     public void Settings()
     {
         SceneManager.LoadScene("Settings");
