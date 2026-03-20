@@ -7,7 +7,7 @@ public class MainMenu : MonoBehaviour
 {
     public void PlayGame()
     {
-        SceneManager.LoadScene("Level1a"); // Opens Game Scene
+        SceneManager.LoadScene("Outside Town"); // Opens Game Scene
     }
 
     public void Settings()

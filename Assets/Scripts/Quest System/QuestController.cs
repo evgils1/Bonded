@@ -33,28 +33,6 @@ public class QuestController : MonoBehaviour
 
     public bool IsQuestActive(string questId) => activeQuests.Exists(q => q.QuestID == questId);
 
-    //check if quest objective is completed, if so, mark quest as completed and update quest log
-  /*  public void CheckQuestCompletion(string questId)
-    {
-        QuestProgress quest = activeQuests.Find(q => q.QuestID == questId);
-        Debug.Log("Checking objective completion: " + quest.objectives.Count);
-        for (int i = 0; quest.objectives.Count > i; i++)
-        {
-            if (quest.objectives[i].currentAmount == quest.objectives[i].requiredAmount)
-            {
-                objectivesComplete++;
-            }
-        }
-
-        if(objectivesComplete == quest.objectives.Count - 1)
-        {
-            Debug.Log("All objectives Compeleted");
-            
-
-        }
-    }
-  */
-
     public bool IsQuestCompleted(string questId)
     {
         QuestProgress quest = activeQuests.Find(q => q.QuestID == questId);
