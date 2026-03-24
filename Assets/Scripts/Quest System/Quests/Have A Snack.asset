@@ -15,10 +15,16 @@ MonoBehaviour:
   questID: a56e6eea-7dfd-4992-a628-065219f8c064
   questName: Have A Snack
   description: Have a Snack
-  repReward: 1
   objectives:
-  - objectiveID: Food
+  - objectiveID: 1
     description: Steal food from the kitchen
     type: 0
-    requiredAmount: 3
+    requiredAmount: 2
     currentAmount: 0
+  rewards:
+  - type: 1
+    rewardID: 0
+    amount: 5
+  - type: 0
+    rewardID: 2
+    amount: 10

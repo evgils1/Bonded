@@ -12,9 +12,13 @@ PrefabInstance:
       propertyPath: Id
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 1487393180035442304, guid: adb6bb3d1614f4c4fb455c60910e73b0, type: 3}
+      propertyPath: m_fontSize
+      value: 36
+      objectReference: {fileID: 0}
     - target: {fileID: 4350923239472910838, guid: adb6bb3d1614f4c4fb455c60910e73b0, type: 3}
       propertyPath: m_Name
-      value: Jingles Variant
+      value: Coin
       objectReference: {fileID: 0}
     - target: {fileID: 6369851129958582091, guid: adb6bb3d1614f4c4fb455c60910e73b0, type: 3}
       propertyPath: m_Sprite

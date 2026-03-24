@@ -21,7 +21,10 @@ public class SaveController : MonoBehaviour
         SaveData saveData = new SaveData
         {
             playerPosition = GameObject.Find("Player").transform.position,
-            inventorySaveData = inventoryController.GetInventoryItems()
+            inventorySaveData = inventoryController.GetInventoryItems(),
+            questProgressData = QuestController.Instance.activeQuests,
+            handinQuestIDs = QuestController.Instance.handinQuestIDs
+
         };
 
         File.WriteAllText(saveLocation, JsonUtility.ToJson(saveData));
@@ -35,6 +38,9 @@ public class SaveController : MonoBehaviour
             GameObject.Find("Player").transform.position = saveData.playerPosition;
 
             inventoryController.SetInventoryItems(saveData.inventorySaveData);
+
+            QuestController.Instance.LoadQuestProgress(saveData.questProgressData);
+            QuestController.Instance.handinQuestIDs = saveData.handinQuestIDs;
         }
         else
         {

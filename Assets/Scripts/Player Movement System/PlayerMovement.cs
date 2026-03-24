@@ -72,7 +72,6 @@ public class PlayerMovement : MonoBehaviour
     }
     private void Running(float speed)
     {
-        Debug.Log("Sprint speed: " + speed);
         Vector3 inputDirection = new Vector3(0, 0, 0);
         if (Input.GetKey(KeyCode.W))
         {
@@ -91,7 +90,6 @@ public class PlayerMovement : MonoBehaviour
             inputDirection.x += 1f;
         }
 
-        Debug.Log("Running");
         animator.SetBool("Running", inputDirection != Vector3.zero);
         Vector3 moveDirection = transform.forward * inputDirection.z + transform.right * inputDirection.x;
         transform.position += moveDirection.normalized * speed * Time.deltaTime;

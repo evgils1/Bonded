@@ -58,10 +58,24 @@ public class NPC : MonoBehaviour
         //sync quest data
         SyncQuestState();
 
-        
-        
-        dialogueIndex = 0;
-       
+        //set dialogue based on quest
+        if (reputationManager.currentReputation < dialogueData.reputationThreshold)
+        {
+
+            dialogueIndex = 0;
+        }
+        else if (questState == QuestState.notStarted)
+        {
+            dialogueIndex = 3;
+        }
+        else if (questState == QuestState.inProgress)
+        {
+            dialogueIndex = dialogueData.questInProgressIndex;
+        }
+        else if (questState == QuestState.completed)
+        {
+            dialogueIndex = dialogueData.questCompletedIndex;
+        }
 
         isDialogueActive = true;
 
@@ -75,7 +89,13 @@ public class NPC : MonoBehaviour
     {
         if (dialogueData.quest == null) return;
         string questId = dialogueData.quest.questID;
-        if(QuestController.Instance.IsQuestActive(questId))
+        if(QuestController.Instance.IsQuestCompleted(questId) || QuestController.Instance.IsQuestHandedIn(questId))
+        {
+            Debug.Log($"NPC: has quest been handed in? {QuestController.Instance.IsQuestHandedIn(questId)} ");
+            questState = QuestState.completed;
+
+        }
+        else if(QuestController.Instance.IsQuestActive(questId))
         {
             questState = QuestState.inProgress;
         }
@@ -174,11 +194,23 @@ public class NPC : MonoBehaviour
     }
     public void EndDialogue()
     {
+        Debug.Log($"NPC: current quest state: {questState}, Questcontroller register: {QuestController.Instance.IsQuestHandedIn(dialogueData.quest.questID)}");
+        if (questState == QuestState.completed && !QuestController.Instance.IsQuestHandedIn(dialogueData.quest.questID))
+        {
+            Debug.Log("NPC: quest completed & not processed yet");
+            HandleQuestCompletion(dialogueData.quest);
+        }
         StopAllCoroutines();
         isDialogueActive = false;
         dialogueUI.SetDialogueText("");
         dialogueUI.ShowDialogueUI(false);
-        //unpause game
+    }
+    void HandleQuestCompletion(Quest quest)
+    {
+        Debug.Log("NPC: handling quest completion");
+        RewardsController.Instance.GiveQuestRewards(quest);
+        QuestController.Instance.HandInQuest(quest.questID);
+
     }
 
 }

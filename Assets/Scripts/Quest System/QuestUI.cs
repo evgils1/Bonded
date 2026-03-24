@@ -2,6 +2,7 @@ using UnityEngine;
 using System.Collections.Generic;
 using System.Collections;
 using TMPro;
+using Unity.VisualScripting;
 
 
 
@@ -42,19 +43,18 @@ public class QuestUI : MonoBehaviour
 
              foreach (var objective in quest.objectives)
              {
-                 GameObject objTextGO = Instantiate(objectiveTextPrefab, objectiveList);
-                 TMP_Text objText = objTextGO.GetComponent<TMP_Text>();
-                if(objective.requiredAmount == 1)
+                GameObject objTextGO = Instantiate(objectiveTextPrefab, objectiveList);
+                TMP_Text objText = objTextGO.GetComponent<TMP_Text>();
+                objText.text = $"{objective.description}: {objective.currentAmount}/{objective.requiredAmount}";
+                if (objective.requiredAmount == 1)
                 {
-                    objText.text = $"{objective.description}: {(objective.isCompleted ? "Completed" : "Incomplete") + "This is a test"}";
+                    objText.text = $"{objective.description}: {(objective.isCompleted ? "Completed" : "Incomplete")}";
                 }
-                 else if (objective.requiredAmount > 0)
-                 {
-                     objText.text = $"{objective.description}: {objective.currentAmount}/{objective.requiredAmount}";
-                 }
-                
-                 objText.text = objective.description;
-
+                else if (objective.requiredAmount > 1)
+                {
+                    objText.text = $"{objective.description}: {objective.currentAmount}/{objective.requiredAmount}";
+                }
+               
              }
          }
 
