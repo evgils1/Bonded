@@ -12,16 +12,10 @@ public class QuestUI : MonoBehaviour
     public GameObject questEntryPrefab;
     public GameObject objectiveTextPrefab;
 
-    public Quest testQuest;
-    public int testQuestamount;
     private List<QuestProgress> testQuests = new();
 
     void Start()
     {
-        for (int i = 0; i < testQuestamount; i++)
-        {
-            testQuests.Add(new QuestProgress(testQuest));
-        }
         UpdateQuestUI();
     }
 

@@ -1,0 +1,2665 @@
+fileFormatVersion: 2
+guid: 7428e20578c3cbd40bc07522e6db23c6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5221320100829461876
+    second: M_YFFlM_04_MaskMap_0
+  - first:
+      213: 2299649605741761155
+    second: M_YFFlM_04_MaskMap_1
+  - first:
+      213: 699816031804048387
+    second: M_YFFlM_04_MaskMap_2
+  - first:
+      213: 3371069337309247814
+    second: M_YFFlM_04_MaskMap_3
+  - first:
+      213: -2583281347354998987
+    second: M_YFFlM_04_MaskMap_4
+  - first:
+      213: -4367704605808728559
+    second: M_YFFlM_04_MaskMap_5
+  - first:
+      213: -1327028742229325215
+    second: M_YFFlM_04_MaskMap_6
+  - first:
+      213: 2117667530583258727
+    second: M_YFFlM_04_MaskMap_7
+  - first:
+      213: 7571225842618315929
+    second: M_YFFlM_04_MaskMap_8
+  - first:
+      213: 2458175258828809840
+    second: M_YFFlM_04_MaskMap_9
+  - first:
+      213: 3020266103097742387
+    second: M_YFFlM_04_MaskMap_10
+  - first:
+      213: -2422334262731605997
+    second: M_YFFlM_04_MaskMap_11
+  - first:
+      213: 1203926004280690642
+    second: M_YFFlM_04_MaskMap_12
+  - first:
+      213: 5797132847202164861
+    second: M_YFFlM_04_MaskMap_13
+  - first:
+      213: 5507583067342437765
+    second: M_YFFlM_04_MaskMap_14
+  - first:
+      213: 2446809707154859708
+    second: M_YFFlM_04_MaskMap_15
+  - first:
+      213: -4588712320878368147
+    second: M_YFFlM_04_MaskMap_16
+  - first:
+      213: -5010317501828289852
+    second: M_YFFlM_04_MaskMap_17
+  - first:
+      213: 2546147800568858728
+    second: M_YFFlM_04_MaskMap_18
+  - first:
+      213: 8118376055408098320
+    second: M_YFFlM_04_MaskMap_19
+  - first:
+      213: 5367015523215401099
+    second: M_YFFlM_04_MaskMap_20
+  - first:
+      213: 254534361924653679
+    second: M_YFFlM_04_MaskMap_21
+  - first:
+      213: 4651885296619134890
+    second: M_YFFlM_04_MaskMap_22
+  - first:
+      213: 870097420405032450
+    second: M_YFFlM_04_MaskMap_23
+  - first:
+      213: -5865465235896979578
+    second: M_YFFlM_04_MaskMap_24
+  - first:
+      213: -7957053235723742753
+    second: M_YFFlM_04_MaskMap_25
+  - first:
+      213: -5944325402380301872
+    second: M_YFFlM_04_MaskMap_26
+  - first:
+      213: 2435030903182402940
+    second: M_YFFlM_04_MaskMap_27
+  - first:
+      213: -5415989268981850514
+    second: M_YFFlM_04_MaskMap_28
+  - first:
+      213: -834303388832195577
+    second: M_YFFlM_04_MaskMap_29
+  - first:
+      213: -5341063081725274704
+    second: M_YFFlM_04_MaskMap_30
+  - first:
+      213: 7576390197286599548
+    second: M_YFFlM_04_MaskMap_31
+  - first:
+      213: -8148131221446442948
+    second: M_YFFlM_04_MaskMap_32
+  - first:
+      213: -8388852127443343230
+    second: M_YFFlM_04_MaskMap_33
+  - first:
+      213: 2945314026359599316
+    second: M_YFFlM_04_MaskMap_34
+  - first:
+      213: -2613369824539331263
+    second: M_YFFlM_04_MaskMap_35
+  - first:
+      213: 1803518350289605482
+    second: M_YFFlM_04_MaskMap_36
+  - first:
+      213: 8898998523486380855
+    second: M_YFFlM_04_MaskMap_37
+  - first:
+      213: 7756646580954676597
+    second: M_YFFlM_04_MaskMap_38
+  - first:
+      213: -8638958469208239237
+    second: M_YFFlM_04_MaskMap_39
+  - first:
+      213: 134679260744524917
+    second: M_YFFlM_04_MaskMap_40
+  - first:
+      213: 246935858570985332
+    second: M_YFFlM_04_MaskMap_41
+  - first:
+      213: 4514772878458156822
+    second: M_YFFlM_04_MaskMap_42
+  - first:
+      213: 7329275401708023256
+    second: M_YFFlM_04_MaskMap_43
+  - first:
+      213: -7142572920713446675
+    second: M_YFFlM_04_MaskMap_44
+  - first:
+      213: 7713173560377081494
+    second: M_YFFlM_04_MaskMap_45
+  - first:
+      213: -2753502154340310821
+    second: M_YFFlM_04_MaskMap_46
+  - first:
+      213: -2337870520052425907
+    second: M_YFFlM_04_MaskMap_47
+  - first:
+      213: -5048076609271683998
+    second: M_YFFlM_04_MaskMap_48
+  - first:
+      213: 7246652756913475193
+    second: M_YFFlM_04_MaskMap_49
+  - first:
+      213: 2471882535647655286
+    second: M_YFFlM_04_MaskMap_50
+  - first:
+      213: 3071523401215126521
+    second: M_YFFlM_04_MaskMap_51
+  - first:
+      213: -398407565707599543
+    second: M_YFFlM_04_MaskMap_52
+  - first:
+      213: -1942500498592413717
+    second: M_YFFlM_04_MaskMap_53
+  - first:
+      213: 1148163888387726081
+    second: M_YFFlM_04_MaskMap_54
+  - first:
+      213: 8626194395249465060
+    second: M_YFFlM_04_MaskMap_55
+  - first:
+      213: 8849702477439029374
+    second: M_YFFlM_04_MaskMap_56
+  - first:
+      213: -3143875330046645674
+    second: M_YFFlM_04_MaskMap_57
+  - first:
+      213: 1548002588513208391
+    second: M_YFFlM_04_MaskMap_58
+  - first:
+      213: -152730042374873609
+    second: M_YFFlM_04_MaskMap_59
+  - first:
+      213: -6534740782215371532
+    second: M_YFFlM_04_MaskMap_60
+  - first:
+      213: 8050811697684029973
+    second: M_YFFlM_04_MaskMap_61
+  - first:
+      213: 4209823119909113300
+    second: M_YFFlM_04_MaskMap_62
+  - first:
+      213: 1799018622962876684
+    second: M_YFFlM_04_MaskMap_63
+  - first:
+      213: -5132728850692110366
+    second: M_YFFlM_04_MaskMap_64
+  - first:
+      213: 2160926332956833701
+    second: M_YFFlM_04_MaskMap_65
+  - first:
+      213: 8564932725342628962
+    second: M_YFFlM_04_MaskMap_66
+  - first:
+      213: 8162645067614611970
+    second: M_YFFlM_04_MaskMap_67
+  - first:
+      213: -107165184102059314
+    second: M_YFFlM_04_MaskMap_68
+  - first:
+      213: -6844296769566161646
+    second: M_YFFlM_04_MaskMap_69
+  - first:
+      213: 85650803419622866
+    second: M_YFFlM_04_MaskMap_70
+  - first:
+      213: -6043789281769558982
+    second: M_YFFlM_04_MaskMap_71
+  - first:
+      213: -5109226761214211559
+    second: M_YFFlM_04_MaskMap_72
+  - first:
+      213: 6010361146594922015
+    second: M_YFFlM_04_MaskMap_73
+  - first:
+      213: -3808569045571766545
+    second: M_YFFlM_04_MaskMap_74
+  - first:
+      213: -5315533233477611884
+    second: M_YFFlM_04_MaskMap_75
+  - first:
+      213: -1137858432439159832
+    second: M_YFFlM_04_MaskMap_76
+  - first:
+      213: 8034670160808939716
+    second: M_YFFlM_04_MaskMap_77
+  - first:
+      213: -8333689092935629373
+    second: M_YFFlM_04_MaskMap_78
+  - first:
+      213: 4887381216618722442
+    second: M_YFFlM_04_MaskMap_79
+  - first:
+      213: 1541321524909787179
+    second: M_YFFlM_04_MaskMap_80
+  - first:
+      213: -8173566285387923692
+    second: M_YFFlM_04_MaskMap_81
+  - first:
+      213: 1903988654802631646
+    second: M_YFFlM_04_MaskMap_82
+  - first:
+      213: 3952138993705080550
+    second: M_YFFlM_04_MaskMap_83
+  - first:
+      213: 4868827707761399109
+    second: M_YFFlM_04_MaskMap_84
+  - first:
+      213: 385020441974583960
+    second: M_YFFlM_04_MaskMap_85
+  - first:
+      213: 8207371920735217673
+    second: M_YFFlM_04_MaskMap_86
+  - first:
+      213: 2645330484268914468
+    second: M_YFFlM_04_MaskMap_87
+  - first:
+      213: -3725672081324970550
+    second: M_YFFlM_04_MaskMap_88
+  - first:
+      213: 8454383735498471330
+    second: M_YFFlM_04_MaskMap_89
+  - first:
+      213: -2709960315460681940
+    second: M_YFFlM_04_MaskMap_90
+  - first:
+      213: 8499688820272725847
+    second: M_YFFlM_04_MaskMap_91
+  - first:
+      213: 7147444601341378284
+    second: M_YFFlM_04_MaskMap_92
+  - first:
+      213: 91828727516456226
+    second: M_YFFlM_04_MaskMap_93
+  - first:
+      213: 807405866655045438
+    second: M_YFFlM_04_MaskMap_94
+  - first:
+      213: -3993374786552895660
+    second: M_YFFlM_04_MaskMap_95
+  - first:
+      213: 3019629240293614682
+    second: M_YFFlM_04_MaskMap_96
+  - first:
+      213: -5299087147053014838
+    second: M_YFFlM_04_MaskMap_97
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 639
+        width: 138
+        height: 385
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c82047338052a87b0800000000000000
+      internalID: -5221320100829461876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_1
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 719
+        width: 150
+        height: 305
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 382da12e12ff9ef10800000000000000
+      internalID: 2299649605741761155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 992
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 304cdcf19fe36b900800000000000000
+      internalID: 699816031804048387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_3
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 896
+        width: 127
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 649778b93b178ce20800000000000000
+      internalID: 3371069337309247814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_4
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 984
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53743082d47562cd0800000000000000
+      internalID: -2583281347354998987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_5
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 777
+        width: 263
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 116eee65dcbc263c0800000000000000
+      internalID: -4367704605808728559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_6
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 938
+        width: 90
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16a00bcc362759de0800000000000000
+      internalID: -1327028742229325215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_7
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 982
+        width: 49
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7663bc03667736d10800000000000000
+      internalID: 2117667530583258727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_8
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 895
+        width: 127
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 994b58f2ac5621960800000000000000
+      internalID: 7571225842618315929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_9
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 1006
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 076252abf513d1220800000000000000
+      internalID: 2458175258828809840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_10
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 990
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3345b4ac4042ae920800000000000000
+      internalID: 3020266103097742387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_11
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 767
+        width: 135
+        height: 257
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 318ff9672d3226ed0800000000000000
+      internalID: -2422334262731605997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_12
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 976
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d7810d725435b010800000000000000
+      internalID: 1203926004280690642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_13
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 799
+        width: 130
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d70eb392c9d837050800000000000000
+      internalID: 5797132847202164861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_14
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 965
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58df6eb8e9dde6c40800000000000000
+      internalID: 5507583067342437765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_15
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 939
+        width: 24
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb661f30770d4f120800000000000000
+      internalID: 2446809707154859708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_16
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 975
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6a2699c47e9150c0800000000000000
+      internalID: -4588712320878368147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_17
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 951
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ca2a9327c6c77ab0800000000000000
+      internalID: -5010317501828289852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_18
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 895
+        width: 30
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8688c8e3febb55320800000000000000
+      internalID: 2546147800568858728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_19
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 895
+        width: 74
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01cf2a762044aa070800000000000000
+      internalID: 8118376055408098320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_20
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 934
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b80e245ce287b7a40800000000000000
+      internalID: 5367015523215401099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_21
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 424
+        width: 137
+        height: 472
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6256a157a9488300800000000000000
+      internalID: 254534361924653679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_22
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 879
+        width: 34
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaf98d0d701de8040800000000000000
+      internalID: 4651885296619134890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_23
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 884
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 206c93f6ef4331c00800000000000000
+      internalID: 870097420405032450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_24
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 868
+        width: 35
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f25fbc17ea99ea0800000000000000
+      internalID: -5865465235896979578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_25
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 749
+        width: 131
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd150d98d3ed29190800000000000000
+      internalID: -7957053235723742753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_26
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 777
+        width: 107
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d98ac97a83818da0800000000000000
+      internalID: -5944325402380301872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_27
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 883
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c75294184b7fac120800000000000000
+      internalID: 2435030903182402940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_28
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 884
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6e520b747a86d4b0800000000000000
+      internalID: -5415989268981850514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_29
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 896
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70c90c9fc75fb64f0800000000000000
+      internalID: -834303388832195577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_30
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 767
+        width: 83
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b5dfc2ec6bb0e5b0800000000000000
+      internalID: -5341063081725274704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_31
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 769
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7bf4053ebeb42960800000000000000
+      internalID: 7576390197286599548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_32
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 747
+        width: 41
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c304a6223d50cee80800000000000000
+      internalID: -8148131221446442948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_33
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 763
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 288a576af6fc49b80800000000000000
+      internalID: -8388852127443343230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_34
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 716
+        width: 66
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d0b325808bdfd820800000000000000
+      internalID: 2945314026359599316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_35
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 768
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 145bb95adf17bbbd0800000000000000
+      internalID: -2613369824539331263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_36
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 768
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6319e65262670910800000000000000
+      internalID: 1803518350289605482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_37
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 769
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 733a12912089f7b70800000000000000
+      internalID: 8898998523486380855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_38
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 768
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57d3d0a08f425ab60800000000000000
+      internalID: 7756646580954676597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_39
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 639
+        width: 142
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b739d7d1b014c1880800000000000000
+      internalID: -8638958469208239237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_40
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 561
+        width: 130
+        height: 277
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5742a47f21a7ed100800000000000000
+      internalID: 134679260744524917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_41
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 496
+        width: 257
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47ffd64eada4d6300800000000000000
+      internalID: 246935858570985332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_42
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 759
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 617f01e3302b7ae30800000000000000
+      internalID: 4514772878458156822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_43
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 751
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dda0db4521d6b560800000000000000
+      internalID: 7329275401708023256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_44
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 759
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deafc8685cb70ec90800000000000000
+      internalID: -7142572920713446675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_45
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 754
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69ef53dac72ba0b60800000000000000
+      internalID: 7713173560377081494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_46
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 638
+        width: 96
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd0e54a116899c9d0800000000000000
+      internalID: -2753502154340310821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_47
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 752
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4bda6906273e8fd0800000000000000
+      internalID: -2337870520052425907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_48
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 735
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2642769d111a1f9b0800000000000000
+      internalID: -5048076609271683998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_49
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 743
+        width: 23
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97ece6ab948419460800000000000000
+      internalID: 7246652756913475193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_50
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 749
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67535cfc114ed4220800000000000000
+      internalID: 2471882535647655286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_51
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 127
+        width: 180
+        height: 602
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fb2ab0824e30aa20800000000000000
+      internalID: 3071523401215126521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_52
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 512
+        width: 130
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 941ab2a0e62987af0800000000000000
+      internalID: -398407565707599543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_53
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 697
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be7416d961ada05e0800000000000000
+      internalID: -1942500498592413717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_54
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 705
+        width: 11
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10b184729f81fef00800000000000000
+      internalID: 1148163888387726081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_55
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 255
+        width: 137
+        height: 459
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e65f44591666b770800000000000000
+      internalID: 8626194395249465060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_56
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 599
+        width: 73
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e70d5a7f38570da70800000000000000
+      internalID: 8849702477439029374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_57
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 702
+        width: 74
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65aa4765b06be54d0800000000000000
+      internalID: -3143875330046645674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_58
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 684
+        width: 48
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74807bf072c9b7510800000000000000
+      internalID: 1548002588513208391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_59
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 681
+        width: 40
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fd17bde5d461edf0800000000000000
+      internalID: -152730042374873609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_60
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 0
+        width: 130
+        height: 513
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f46bc091efef45a0800000000000000
+      internalID: -6534740782215371532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_61
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 511
+        width: 55
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5122402859a3abf60800000000000000
+      internalID: 8050811697684029973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_62
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 507
+        width: 144
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ddc86da2db4c6a30800000000000000
+      internalID: 4209823119909113300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_63
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 180
+        width: 208
+        height: 368
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c01c30ee7e567f810800000000000000
+      internalID: 1799018622962876684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_64
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 480
+        width: 43
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e7091efd42e4c8b0800000000000000
+      internalID: -5132728850692110366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_65
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 511
+        width: 112
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a7fdadfc072dfd10800000000000000
+      internalID: 2160926332956833701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_66
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 150
+        width: 258
+        height: 364
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c6a2b4fe0ccd670800000000000000
+      internalID: 8564932725342628962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_67
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 511
+        width: 39
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20a63c2017a874170800000000000000
+      internalID: 8162645067614611970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_68
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 383
+        width: 130
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec2be4535d5438ef0800000000000000
+      internalID: -107165184102059314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_69
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 255
+        width: 134
+        height: 289
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 215c7a8c95c2401a0800000000000000
+      internalID: -6844296769566161646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_70
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 470
+        width: 94
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ddad80b3fa403100800000000000000
+      internalID: 85650803419622866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_71
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 381
+        width: 129
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3cefca6ba5202ca0800000000000000
+      internalID: -6043789281769558982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_72
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 403
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91a48ec94516819b0800000000000000
+      internalID: -5109226761214211559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_73
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 370
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1e899a5e97196350800000000000000
+      internalID: 6010361146594922015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_74
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 366
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe67528b1ae352bc0800000000000000
+      internalID: -3808569045571766545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_75
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 374
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49e88c2efae6b36b0800000000000000
+      internalID: -5315533233477611884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_76
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 363
+        width: 44
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e3f7c9c8c38530f0800000000000000
+      internalID: -1137858432439159832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_77
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 266
+        width: 77
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c0927611f1e08f60800000000000000
+      internalID: 8034670160808939716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_78
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 0
+        width: 134
+        height: 373
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c5460b7ce9c85c80800000000000000
+      internalID: -8333689092935629373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_79
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 364
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a84b972725773d340800000000000000
+      internalID: 4887381216618722442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_80
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 359
+        width: 22
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2849e8b2cfd36510800000000000000
+      internalID: 1541321524909787179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_81
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 233
+        width: 31
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41ff753d4c8a19e80800000000000000
+      internalID: -8173566285387923692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_82
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 123
+        width: 139
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edb72e108935c6a10800000000000000
+      internalID: 1903988654802631646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_83
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 128
+        width: 65
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e6d2c6b971d8d630800000000000000
+      internalID: 3952138993705080550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_84
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 0
+        width: 137
+        height: 276
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54592b9010d819340800000000000000
+      internalID: 4868827707761399109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_85
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 0
+        width: 129
+        height: 257
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 892b8235d0ed75500800000000000000
+      internalID: 385020441974583960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_86
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 158
+        width: 22
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90820f2074176e170800000000000000
+      internalID: 8207371920735217673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_87
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 127
+        width: 83
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4275c545f0a16b420800000000000000
+      internalID: 2645330484268914468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_88
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 174
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acde8034bf0cb4cc0800000000000000
+      internalID: -3725672081324970550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_89
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 148
+        width: 23
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a7f935d631045570800000000000000
+      internalID: 8454383735498471330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_90
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 0
+        width: 136
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2f7f897379446ad0800000000000000
+      internalID: -2709960315460681940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_91
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 142
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75ff6b1e2f5f4f570800000000000000
+      internalID: 8499688820272725847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_92
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 144
+        width: 12
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cee7cb20ff2d03360800000000000000
+      internalID: 7147444601341378284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_93
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 129
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2256bcbbdbd364100800000000000000
+      internalID: 91828727516456226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_94
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 35
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e375a8f9b5b743b00800000000000000
+      internalID: 807405866655045438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_95
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 137
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45763881acea498c0800000000000000
+      internalID: -3993374786552895660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_96
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 0
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a54651d9bc0e7e920800000000000000
+      internalID: 3019629240293614682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: M_YFFlM_04_MaskMap_97
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 0
+        width: 28
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac02116c05cd576b0800000000000000
+      internalID: -5299087147053014838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      M_YFFlM_04_MaskMap_0: -5221320100829461876
+      M_YFFlM_04_MaskMap_1: 2299649605741761155
+      M_YFFlM_04_MaskMap_10: 3020266103097742387
+      M_YFFlM_04_MaskMap_11: -2422334262731605997
+      M_YFFlM_04_MaskMap_12: 1203926004280690642
+      M_YFFlM_04_MaskMap_13: 5797132847202164861
+      M_YFFlM_04_MaskMap_14: 5507583067342437765
+      M_YFFlM_04_MaskMap_15: 2446809707154859708
+      M_YFFlM_04_MaskMap_16: -4588712320878368147
+      M_YFFlM_04_MaskMap_17: -5010317501828289852
+      M_YFFlM_04_MaskMap_18: 2546147800568858728
+      M_YFFlM_04_MaskMap_19: 8118376055408098320
+      M_YFFlM_04_MaskMap_2: 699816031804048387
+      M_YFFlM_04_MaskMap_20: 5367015523215401099
+      M_YFFlM_04_MaskMap_21: 254534361924653679
+      M_YFFlM_04_MaskMap_22: 4651885296619134890
+      M_YFFlM_04_MaskMap_23: 870097420405032450
+      M_YFFlM_04_MaskMap_24: -5865465235896979578
+      M_YFFlM_04_MaskMap_25: -7957053235723742753
+      M_YFFlM_04_MaskMap_26: -5944325402380301872
+      M_YFFlM_04_MaskMap_27: 2435030903182402940
+      M_YFFlM_04_MaskMap_28: -5415989268981850514
+      M_YFFlM_04_MaskMap_29: -834303388832195577
+      M_YFFlM_04_MaskMap_3: 3371069337309247814
+      M_YFFlM_04_MaskMap_30: -5341063081725274704
+      M_YFFlM_04_MaskMap_31: 7576390197286599548
+      M_YFFlM_04_MaskMap_32: -8148131221446442948
+      M_YFFlM_04_MaskMap_33: -8388852127443343230
+      M_YFFlM_04_MaskMap_34: 2945314026359599316
+      M_YFFlM_04_MaskMap_35: -2613369824539331263
+      M_YFFlM_04_MaskMap_36: 1803518350289605482
+      M_YFFlM_04_MaskMap_37: 8898998523486380855
+      M_YFFlM_04_MaskMap_38: 7756646580954676597
+      M_YFFlM_04_MaskMap_39: -8638958469208239237
+      M_YFFlM_04_MaskMap_4: -2583281347354998987
+      M_YFFlM_04_MaskMap_40: 134679260744524917
+      M_YFFlM_04_MaskMap_41: 246935858570985332
+      M_YFFlM_04_MaskMap_42: 4514772878458156822
+      M_YFFlM_04_MaskMap_43: 7329275401708023256
+      M_YFFlM_04_MaskMap_44: -7142572920713446675
+      M_YFFlM_04_MaskMap_45: 7713173560377081494
+      M_YFFlM_04_MaskMap_46: -2753502154340310821
+      M_YFFlM_04_MaskMap_47: -2337870520052425907
+      M_YFFlM_04_MaskMap_48: -5048076609271683998
+      M_YFFlM_04_MaskMap_49: 7246652756913475193
+      M_YFFlM_04_MaskMap_5: -4367704605808728559
+      M_YFFlM_04_MaskMap_50: 2471882535647655286
+      M_YFFlM_04_MaskMap_51: 3071523401215126521
+      M_YFFlM_04_MaskMap_52: -398407565707599543
+      M_YFFlM_04_MaskMap_53: -1942500498592413717
+      M_YFFlM_04_MaskMap_54: 1148163888387726081
+      M_YFFlM_04_MaskMap_55: 8626194395249465060
+      M_YFFlM_04_MaskMap_56: 8849702477439029374
+      M_YFFlM_04_MaskMap_57: -3143875330046645674
+      M_YFFlM_04_MaskMap_58: 1548002588513208391
+      M_YFFlM_04_MaskMap_59: -152730042374873609
+      M_YFFlM_04_MaskMap_6: -1327028742229325215
+      M_YFFlM_04_MaskMap_60: -6534740782215371532
+      M_YFFlM_04_MaskMap_61: 8050811697684029973
+      M_YFFlM_04_MaskMap_62: 4209823119909113300
+      M_YFFlM_04_MaskMap_63: 1799018622962876684
+      M_YFFlM_04_MaskMap_64: -5132728850692110366
+      M_YFFlM_04_MaskMap_65: 2160926332956833701
+      M_YFFlM_04_MaskMap_66: 8564932725342628962
+      M_YFFlM_04_MaskMap_67: 8162645067614611970
+      M_YFFlM_04_MaskMap_68: -107165184102059314
+      M_YFFlM_04_MaskMap_69: -6844296769566161646
+      M_YFFlM_04_MaskMap_7: 2117667530583258727
+      M_YFFlM_04_MaskMap_70: 85650803419622866
+      M_YFFlM_04_MaskMap_71: -6043789281769558982
+      M_YFFlM_04_MaskMap_72: -5109226761214211559
+      M_YFFlM_04_MaskMap_73: 6010361146594922015
+      M_YFFlM_04_MaskMap_74: -3808569045571766545
+      M_YFFlM_04_MaskMap_75: -5315533233477611884
+      M_YFFlM_04_MaskMap_76: -1137858432439159832
+      M_YFFlM_04_MaskMap_77: 8034670160808939716
+      M_YFFlM_04_MaskMap_78: -8333689092935629373
+      M_YFFlM_04_MaskMap_79: 4887381216618722442
+      M_YFFlM_04_MaskMap_8: 7571225842618315929
+      M_YFFlM_04_MaskMap_80: 1541321524909787179
+      M_YFFlM_04_MaskMap_81: -8173566285387923692
+      M_YFFlM_04_MaskMap_82: 1903988654802631646
+      M_YFFlM_04_MaskMap_83: 3952138993705080550
+      M_YFFlM_04_MaskMap_84: 4868827707761399109
+      M_YFFlM_04_MaskMap_85: 385020441974583960
+      M_YFFlM_04_MaskMap_86: 8207371920735217673
+      M_YFFlM_04_MaskMap_87: 2645330484268914468
+      M_YFFlM_04_MaskMap_88: -3725672081324970550
+      M_YFFlM_04_MaskMap_89: 8454383735498471330
+      M_YFFlM_04_MaskMap_9: 2458175258828809840
+      M_YFFlM_04_MaskMap_90: -2709960315460681940
+      M_YFFlM_04_MaskMap_91: 8499688820272725847
+      M_YFFlM_04_MaskMap_92: 7147444601341378284
+      M_YFFlM_04_MaskMap_93: 91828727516456226
+      M_YFFlM_04_MaskMap_94: 807405866655045438
+      M_YFFlM_04_MaskMap_95: -3993374786552895660
+      M_YFFlM_04_MaskMap_96: 3019629240293614682
+      M_YFFlM_04_MaskMap_97: -5299087147053014838
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
