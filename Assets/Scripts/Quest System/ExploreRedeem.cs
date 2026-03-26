@@ -9,9 +9,7 @@ public class ExploreRedeem : MonoBehaviour
       
         if (other.name == "Player")
         {
-            //check if quest is active
-            //filter through objectives of quest, if explore objective matches gameobject name & not complete, complete the objective
-            //destroy collision to stop script from constantly running
+            QuestController.Instance.MarkLocationExplored(this.name);
         }
 
     }

@@ -24,17 +24,6 @@ public class ReputationManager : MonoBehaviour
 
     private void Update()
     {
-        // For testing purposes, you can use the following code to increase or decrease reputation with keyboard input.
-        // Remove or comment out this code in production.
-        if (Input.GetKeyDown(KeyCode.UpArrow))
-        {
-            IncreaseReputation(reputationChangeRate);
-        }
-        if (Input.GetKeyDown(KeyCode.DownArrow))
-        {
-            DecreaseReputation(reputationChangeRate);
-            
-        }
         if (Input.GetKeyDown(KeyCode.R))
         {
             Debug.Log("Current reputation: " + reputation);
@@ -55,7 +44,6 @@ public class ReputationManager : MonoBehaviour
     public void IncreaseReputation(float amount)
     {
         currentReputation = reputation;
-        Debug.Log("Current reputation before increase: " + currentReputation + ", reputation value: " + reputation);
         reputation = currentReputation + amount;
         if (reputation > max)
         {

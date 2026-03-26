@@ -16,12 +16,17 @@ public class QuestController : MonoBehaviour
 
     private int objectivesComplete;
 
+    private AudioSource completion;
+    // track explored location IDs (used for Explore objectives)
+    private readonly HashSet<string> exploredLocations = new();
+
     private void Awake()
     {
         if (Instance == null) Instance = this;
         else Destroy(gameObject);
 
         questUI = FindObjectOfType<QuestUI>();
+        completion = GameObject.Find("Objective Complete").GetComponent<AudioSource>();
         InventoryController.Instance.OnInventoryChanged += CheckInventoryForQuests;
     }
 
@@ -64,6 +69,47 @@ public class QuestController : MonoBehaviour
         }
         questUI.UpdateQuestUI();
     }
+
+    public void CheckExploredForQuests()
+    {
+        // Update all active quests for Explore objectives based on exploredLocations
+        foreach (QuestProgress quest in activeQuests)
+        {
+            foreach (QuestObjective questObjective in quest.objectives)
+            {
+                if (questObjective.type != ObjectiveType.Explore) continue;
+
+                // For explore objectives we treat the objectiveID as the location/area id to check.
+                // If the location has been explored, set currentAmount to 1 (or the required amount limit).
+                bool explored = !string.IsNullOrEmpty(questObjective.objectiveID) && exploredLocations.Contains(questObjective.objectiveID);
+                int newAmount = explored ? Mathf.Min(1, questObjective.requiredAmount) : 0;
+
+                if (questObjective.currentAmount != newAmount)
+                {
+                    questObjective.currentAmount = newAmount;
+                }
+            }
+            if (IsQuestCompleted(quest.QuestID))
+            {
+                HandInQuest(quest.QuestID);
+                Debug.Log("Quest Complete");
+            }
+        }
+        questUI?.UpdateQuestUI();
+    }
+
+    // Call this from your exploration logic (e.g. trigger when player enters an area)
+    public void MarkLocationExplored(string locationID)
+    {
+        if (string.IsNullOrEmpty(locationID))
+            return;
+
+        // If this is a new explored location, update quests that depend on it
+        if (exploredLocations.Add(locationID))
+        {
+            CheckExploredForQuests();
+        }
+    }
     public void LoadQuestProgress(List<QuestProgress> savedQuests)
     {
         activeQuests = savedQuests ?? new(); //loads saved quest or if null makes one
@@ -72,22 +118,18 @@ public class QuestController : MonoBehaviour
     }
     public void HandInQuest(string questId)
     {
-        Debug.Log("QUEST CONTROLLER: Quest being handed in");
         //remove any items (inventory system not implemented
         if (!RemoveRequiredItemsFromInventory(questId))
         {
             return;
         }
-
-        //give player reward (reputation)
-
-
         //remove quest from log
         QuestProgress quest = activeQuests.Find(q => q.QuestID == questId);
         if (quest != null)
         {
             handinQuestIDs.Add(questId);
             activeQuests.Remove(quest);
+            completion.Play();
             questUI.UpdateQuestUI();
         }
     }

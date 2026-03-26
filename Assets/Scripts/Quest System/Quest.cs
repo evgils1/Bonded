@@ -14,7 +14,6 @@ public class Quest : ScriptableObject
 
     private void OnValidate()
     {
-        Debug.Log("Validating Quest: " + questName);
         if (string.IsNullOrEmpty(questID))
         {
             questID = questName + System.Guid.NewGuid().ToString();
