@@ -73,7 +73,7 @@ public class QuestController : MonoBehaviour
     public void CheckExploredForQuests()
     {
         // Update all active quests for Explore objectives based on exploredLocations
-        foreach (QuestProgress quest in activeQuests)
+        foreach (QuestProgress quest in activeQuests.ToArray())
         {
             foreach (QuestObjective questObjective in quest.objectives)
             {
