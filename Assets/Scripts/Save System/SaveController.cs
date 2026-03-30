@@ -7,11 +7,14 @@ public class SaveController : MonoBehaviour
 {
     private string saveLocation;
     private InventoryController inventoryController;
+
+    public ReputationManager reputationController;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         saveLocation = Path.Combine(Application.persistentDataPath, "saveData.json");
         inventoryController = FindObjectOfType < InventoryController>();
+        reputationController = FindObjectOfType<ReputationManager>();
 
         LoadGame();
     }
@@ -23,8 +26,8 @@ public class SaveController : MonoBehaviour
             playerPosition = GameObject.Find("Player").transform.position,
             inventorySaveData = inventoryController.GetInventoryItems(),
             questProgressData = QuestController.Instance.activeQuests,
-            handinQuestIDs = QuestController.Instance.handinQuestIDs
-
+            handinQuestIDs = QuestController.Instance.handinQuestIDs,
+            reputation = reputationController.currentReputation
         };
 
         File.WriteAllText(saveLocation, JsonUtility.ToJson(saveData));
@@ -41,6 +44,8 @@ public class SaveController : MonoBehaviour
 
             QuestController.Instance.LoadQuestProgress(saveData.questProgressData);
             QuestController.Instance.handinQuestIDs = saveData.handinQuestIDs;
+
+            reputationController.currentReputation = saveData.reputation;
         }
         else
         {

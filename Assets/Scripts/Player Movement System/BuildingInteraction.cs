@@ -7,6 +7,12 @@ public class BuildingInteraction : MonoBehaviour
     public Vector3 teleportLocation;
     public Quaternion teleportRotation;
     private GameObject player;
+
+    public bool givesQuest;
+    public bool completesQuest;
+
+    public Quest questToGive;
+    public Quest questToComplete;
     private void Update()
     {
         if (playerDetection)
@@ -24,6 +30,16 @@ public class BuildingInteraction : MonoBehaviour
     {
         player.transform.position = teleportLocation;
         player.transform.rotation = teleportRotation;
+
+        if (completesQuest)
+        {
+           //complete quest
+        }
+
+        if (questToGive)
+        {
+            QuestController.Instance.AcceptQuest(questToComplete);
+        }
     }
     private void OnTriggerEnter(Collider other)
     {

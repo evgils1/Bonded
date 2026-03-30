@@ -51,7 +51,7 @@ public class QuestController : MonoBehaviour
     {
         Dictionary<int, int> itemCounts = InventoryController.Instance.GetItemCounts();
         
-        foreach(QuestProgress quest in activeQuests)
+        foreach(QuestProgress quest in activeQuests.ToArray())
         {
 
             foreach(QuestObjective questObjective in quest.objectives)

@@ -10,4 +10,5 @@ public class SaveData
     public List<InventorySaveData> inventorySaveData;
     public List<QuestProgress> questProgressData;
     public List<string> handinQuestIDs;
+    public float reputation;
 }
