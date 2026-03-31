@@ -332,7 +332,7 @@ MonoBehaviour:
     m_Value: 0
   exposure:
     m_OverrideState: 1
-    m_Value: 0
+    m_Value: 14
   multiplier:
     m_OverrideState: 1
     m_Value: 1
@@ -1267,7 +1267,7 @@ MonoBehaviour:
     m_Value: 0
   exposure:
     m_OverrideState: 1
-    m_Value: 11
+    m_Value: 15
   multiplier:
     m_OverrideState: 1
     m_Value: 1
@@ -1291,7 +1291,7 @@ MonoBehaviour:
     m_Value: 0
   hdriSky:
     m_OverrideState: 1
-    m_Value: {fileID: 8900000, guid: 85fdc8ea005efab47acaf30327201c11, type: 3}
+    m_Value: {fileID: 0}
   distortionMode:
     m_OverrideState: 1
     m_Value: 0
@@ -1491,7 +1491,7 @@ MonoBehaviour:
   active: 1
   skyType:
     m_OverrideState: 1
-    m_Value: 1
+    m_Value: 0
   cloudType:
     m_OverrideState: 1
     m_Value: 0

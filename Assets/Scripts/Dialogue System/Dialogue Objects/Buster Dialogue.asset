@@ -20,14 +20,19 @@ MonoBehaviour:
   - Hey kitty
   - Can I help you?
   - Q:Can I help you?
-  - Go check out that weird sounding tree
-  - Good luck Kitty
-  - Good luck Kitty
-  - Right well then scram!
-  - Have you fixed that tree yet?
-  - Thanks for that
-  autoProgressLines: 010100010000000000
-  endDialogueLines: 000001000000000001010101
+  - Oh no! Maybe I can help you,
+  - But first, can you get rid of those birds for me?
+  - My owner wont let me anywhere near them and they're taunting me!
+  - Oh, I don't know about that kitty
+  - But I can find out for you if you get rid of those damn birds
+  - Did you get rid of those birds?
+  - Thanks kitty! Now I can have some peace
+  - I did some snooping for you
+  - There's a white building a street over
+  - I've seen a couple kitties in tiny cages being carried away by humans
+  - Maybe try there?
+  autoProgressLines: 0101000101000101000101000101010100
+  endDialogueLines: 0000010000000000010001010000000001
   autoProgressDelay: 0.75
   typingSpeed: 0.05
   voiceSound: {fileID: 0}
@@ -35,11 +40,11 @@ MonoBehaviour:
   dialogueChoices:
   - dialogueIndex: 5
     choices:
-    - I've lost my friend
-    - Uhh, I don't know if I can trust you...
+    - I'm trying to find a friend
+    - Where's the shelter?
     nextDialogueIndexes: 0600000009000000
-    givesQuest: 0100
-  questInProgressIndex: 10
-  questCompletedIndex: 11
-  quest: {fileID: 11400000, guid: 2b0cf6c19d072aa41ada5cd8377a213e, type: 2}
+    givesQuest: 0101
+  questInProgressIndex: 11
+  questCompletedIndex: 12
+  quest: {fileID: 11400000, guid: a231e4a6d3c74ec4b89dbaffbf907f40, type: 2}
   reputationThreshold: 15

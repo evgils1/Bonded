@@ -11,7 +11,7 @@ public class BuildingInteraction : MonoBehaviour
     public bool givesQuest;
     public bool completesQuest;
 
-    public Quest questToGive;
+    public Quest[] questToGive;
     public Quest questToComplete;
     private void Update()
     {
@@ -36,9 +36,12 @@ public class BuildingInteraction : MonoBehaviour
            //complete quest
         }
 
-        if (questToGive)
+        if (givesQuest)
         {
-            QuestController.Instance.AcceptQuest(questToComplete);
+            for (int i = 0; i < questToGive.Length; i++)
+            {
+                QuestController.Instance.AcceptQuest(questToGive[i]);
+            }
         }
     }
     private void OnTriggerEnter(Collider other)
