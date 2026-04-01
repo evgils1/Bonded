@@ -13,7 +13,6 @@ public class PlayerItemCollector : MonoBehaviour
     // Update is called once per frame
     private void OnTriggerEnter(Collider other)
     {
-        Debug.Log("Collider triggered");
         if (other.CompareTag("Item"))
         {
             ItemConverter item = other.GetComponent<ItemConverter>();

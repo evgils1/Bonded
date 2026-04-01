@@ -26,7 +26,7 @@ public class DialogueController : MonoBehaviour
     {
         dialoguePanel.SetActive(show);
         dialogueText.gameObject.SetActive(show);
-        dialogueContinue.gameObject.SetActive(show);
+       // dialogueContinue.gameObject.SetActive(show);
         Cursor.visible = show;
         playerMovement.enabled = !show;
         playerLook.enabled = !show;

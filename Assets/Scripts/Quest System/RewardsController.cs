@@ -12,7 +12,6 @@ public class RewardsController : MonoBehaviour
 
     public void GiveQuestRewards(Quest quest)
     {
-        Debug.Log("Giving quest rewards!");
         if(quest?.rewards == null) return;
 
         foreach (var reward in quest.rewards)

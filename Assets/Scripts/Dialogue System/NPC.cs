@@ -6,11 +6,9 @@ using UnityEngine.UI;
 public class NPC : MonoBehaviour
 {
      public NPCDialogue dialogueData;
-    /*public GameObject dialoguePanel;
-    public TMP_Text dialogueText, nameText, dialogueContinue;*/
 
     private DialogueController dialogueUI;
-    private int dialogueIndex;
+    [HideInInspector]public int dialogueIndex;
     private bool isTyping;
     public bool isDialogueActive;
 
@@ -19,6 +17,7 @@ public class NPC : MonoBehaviour
 
     private ReputationManager reputationManager;
     private GameObject player;
+    private CatFreed catFreed;
 
     private void Start()
     {
@@ -27,6 +26,7 @@ public class NPC : MonoBehaviour
         
         player = GameObject.Find("Player");
         reputationManager = player.GetComponent<ReputationManager>();
+        if(this.gameObject.name == "Black Cat") catFreed = this.GetComponent<CatFreed>();
     }
 
     private void Update()
@@ -55,6 +55,18 @@ public class NPC : MonoBehaviour
 
     public void StartDialogue()
     {
+        //check if a quest requires to speak to this npc that is not the quest given by this npc
+        foreach(QuestProgress quest in QuestController.Instance.activeQuests)
+        {
+           foreach(QuestObjective objective in quest.objectives)
+           {
+                if(objective.type == ObjectiveType.Talk && objective.objectiveID == this.gameObject.name+"Chat")
+                {
+
+                    QuestController.Instance.CompleteTalkingObjective(quest.quest);
+                }
+            }
+        }
         //sync quest data
         SyncQuestState();
 
@@ -62,11 +74,11 @@ public class NPC : MonoBehaviour
         if (reputationManager.currentReputation < dialogueData.reputationThreshold)
         {
 
-            dialogueIndex = 0;
+            dialogueIndex = dialogueData.lowRepIndex;
         }
         else if (questState == QuestState.notStarted)
         {
-            dialogueIndex = 3;
+            dialogueIndex = dialogueData.highRepIndex;
         }
         else if (questState == QuestState.inProgress)
         {
@@ -91,7 +103,6 @@ public class NPC : MonoBehaviour
         string questId = dialogueData.quest.questID;
         if(QuestController.Instance.IsQuestCompleted(questId) || QuestController.Instance.IsQuestHandedIn(questId))
         {
-            Debug.Log($"NPC: has quest been handed in? {QuestController.Instance.IsQuestHandedIn(questId)} ");
             questState = QuestState.completed;
 
         }
@@ -139,7 +150,6 @@ public class NPC : MonoBehaviour
         if(dialogueData.endDialogueLines.Length > dialogueIndex && dialogueData.endDialogueLines[dialogueIndex] == true)
         {
             EndDialogue();
-            Debug.Log("Dialogue ended at line index: " + dialogueIndex);
             return;
         }
 
@@ -181,6 +191,7 @@ public class NPC : MonoBehaviour
         {
             QuestController.Instance.AcceptQuest(dialogueData.quest);
             questState = QuestState.inProgress;
+            QuestController.Instance.CheckReputationForQuests();
         }
         dialogueIndex = nextIndex;
         dialogueUI.ClearChoices();
@@ -194,10 +205,8 @@ public class NPC : MonoBehaviour
     }
     public void EndDialogue()
     {
-        Debug.Log($"NPC: current quest state: {questState}, Questcontroller register: {QuestController.Instance.IsQuestHandedIn(dialogueData.quest.questID)}");
         if (questState == QuestState.completed && !QuestController.Instance.IsQuestHandedIn(dialogueData.quest.questID))
         {
-            Debug.Log("NPC: quest completed & not processed yet");
             HandleQuestCompletion(dialogueData.quest);
         }
         StopAllCoroutines();
@@ -207,7 +216,6 @@ public class NPC : MonoBehaviour
     }
     void HandleQuestCompletion(Quest quest)
     {
-        Debug.Log("NPC: handling quest completion");
         RewardsController.Instance.GiveQuestRewards(quest);
         QuestController.Instance.HandInQuest(quest.questID);
 

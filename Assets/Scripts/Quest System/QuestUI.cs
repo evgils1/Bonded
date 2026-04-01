@@ -29,8 +29,7 @@ public class QuestUI : MonoBehaviour
 
          foreach (var quest in QuestController.Instance.activeQuests)
          {
-            if (quest == null) Debug.Log("Quest was deleted on startup");
-            else Debug.Log($"Quest description: {quest.quest.description}");    
+            
              GameObject entry = Instantiate(questEntryPrefab, questListContent);
              TMP_Text questNameText = entry.transform.Find("QuestName").GetComponent<TMP_Text>();
              Transform objectiveList = entry.transform.Find("Objective List");

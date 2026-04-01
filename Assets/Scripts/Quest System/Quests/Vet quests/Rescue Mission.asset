@@ -16,7 +16,7 @@ MonoBehaviour:
   questName: Rescue
   description: Rescue Mission
   objectives:
-  - objectiveID: Key
+  - objectiveID: 3
     description: Find the key
     type: 0
     requiredAmount: 1

@@ -11,7 +11,7 @@ public class DialogueSystem : MonoBehaviour
     [Header("Dialogue UI")]
     [SerializeField] private GameObject dialogueBackground;
     [SerializeField] private GameObject dialogueText;
-    [SerializeField] private GameObject dialoguePrompt;
+   // [SerializeField] private GameObject dialoguePrompt;
 
     [HideInInspector]
     public NPC NPCScript;
@@ -24,7 +24,7 @@ public class DialogueSystem : MonoBehaviour
         interactionPrompt.SetActive(false);
         dialogueBackground.SetActive(false);
         dialogueText.SetActive(false);
-        dialoguePrompt.SetActive(false);
+      //  dialoguePrompt.SetActive(false);
 
     }
     private void Update()
@@ -44,9 +44,12 @@ public class DialogueSystem : MonoBehaviour
     {
         if (other.name == "Player")
         {
-            playerDetection = true;
-            interactionPrompt.SetActive(true);
-            NPCScript = this.transform.parent.GetComponent<NPC>();
+            if (this.enabled)
+            {
+                playerDetection = true;
+                interactionPrompt.SetActive(true);
+                NPCScript = this.transform.parent.GetComponent<NPC>();
+            }
         }
     }
 

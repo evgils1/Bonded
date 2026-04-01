@@ -13,6 +13,19 @@ public class BuildingInteraction : MonoBehaviour
 
     public Quest[] questToGive;
     public Quest questToComplete;
+
+    [Header("End Game")]
+    public bool endsGame;
+    public Quest endQuest;
+    public int requiredReputation;
+    private ReputationManager reputationManager;
+
+    private void Start()
+    {
+        interactionPrompt.SetActive(false);
+        reputationManager = FindAnyObjectByType<ReputationManager>();
+
+    }
     private void Update()
     {
         if (playerDetection)
@@ -31,9 +44,18 @@ public class BuildingInteraction : MonoBehaviour
         player.transform.position = teleportLocation;
         player.transform.rotation = teleportRotation;
 
+        if (endsGame && QuestController.Instance.IsQuestActive(endQuest.questID) && reputationManager.currentReputation >= requiredReputation)
+        {
+            Debug.Log("Game Ended");
+            //disable movement
+
+            //trigger end pop up with quit option
+        }
+
         if (completesQuest)
         {
-           //complete quest
+            Debug.Log("Completed Quest: " + questToComplete.questName);
+            QuestController.Instance.CompletedCustomObjective(questToComplete);
         }
 
         if (givesQuest)
@@ -43,6 +65,7 @@ public class BuildingInteraction : MonoBehaviour
                 QuestController.Instance.AcceptQuest(questToGive[i]);
             }
         }
+
     }
     private void OnTriggerEnter(Collider other)
     {

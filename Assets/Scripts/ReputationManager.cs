@@ -3,16 +3,16 @@ using UnityEngine;
 public class ReputationManager : MonoBehaviour
 {
     [HideInInspector]
-    public float max;
+    public int max;
     [HideInInspector]
-    public float min;
+    public int min;
 
     [HideInInspector]
-    public float reputation;
+    public int reputation;
     [HideInInspector]
-    public float reputationChangeRate;
+    public int reputationChangeRate;
 
-    public float currentReputation;
+    public int currentReputation;
 
     private void Start()
     {
@@ -30,7 +30,7 @@ public class ReputationManager : MonoBehaviour
         }
     }
 
-    public void DecreaseReputation(float amount)
+    public void DecreaseReputation(int amount)
     {
         currentReputation = reputation;
         reputation = currentReputation - amount;
@@ -39,9 +39,10 @@ public class ReputationManager : MonoBehaviour
             reputation = min;
         }
         Debug.Log("Reputation decreased. Current reputation: " + reputation);
+        QuestController.Instance.CheckReputationForQuests();
     }
 
-    public void IncreaseReputation(float amount)
+    public void IncreaseReputation(int amount)
     {
         currentReputation = reputation;
         reputation = currentReputation + amount;
@@ -50,7 +51,6 @@ public class ReputationManager : MonoBehaviour
             reputation = max;
         }
         Debug.Log("Reputation increased. Current reputation: " + reputation);
+        QuestController.Instance.CheckReputationForQuests();
     }
-
-    //Add Save Data and Load Data functions here
 }

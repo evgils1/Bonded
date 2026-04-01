@@ -35,16 +35,13 @@ public class Item : MonoBehaviour
             ItemConverter converter = GetComponent<ItemConverter>();
             quantityText = converter.itemUIPrefab.GetComponentInChildren<TMP_Text>();
         }
-        //Debug.Log($"There are {quantity} of {gameObject.name} in inventory. Gotta check that text exists {quantityText.name}");
         quantityText.text = quantity > 1 ? quantity.ToString() : "";
     }
 
     public void AddToStack(int amount = 1)
     {
-        Debug.Log($"Item: the amount added is {amount}");
         int oldQuantity = quantity;
         quantity += amount;
-        Debug.Log($"Item:Quantity change! old = {oldQuantity}, updated quantity = {quantity}");
         UpdateQuantityDisplay();
     }
 

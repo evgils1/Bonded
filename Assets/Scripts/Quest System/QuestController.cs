@@ -1,8 +1,6 @@
-using Unity.Multiplayer.Center.Common;
 using UnityEngine;
 using System.Collections.Generic;
-using System.Collections;
-using UnityEditor.SceneManagement;
+
 
 public class QuestController : MonoBehaviour
 {
@@ -14,11 +12,12 @@ public class QuestController : MonoBehaviour
 
     public List<string> handinQuestIDs = new();
 
-    private int objectivesComplete;
-
     private AudioSource completion;
+    private AudioSource acceptQuest;
+    private ReputationManager reputationManager;
     // track explored location IDs (used for Explore objectives)
     private readonly HashSet<string> exploredLocations = new();
+
 
     private void Awake()
     {
@@ -28,6 +27,8 @@ public class QuestController : MonoBehaviour
         questUI = FindObjectOfType<QuestUI>();
         completion = GameObject.Find("Objective Complete").GetComponent<AudioSource>();
         InventoryController.Instance.OnInventoryChanged += CheckInventoryForQuests;
+        acceptQuest = GameObject.Find("Accept Quest").GetComponent<AudioSource>();
+        reputationManager = FindObjectOfType<ReputationManager>();
     }
 
     public void AcceptQuest(Quest quest)
@@ -37,6 +38,7 @@ public class QuestController : MonoBehaviour
         activeQuests.Add(new QuestProgress(quest));
         CheckInventoryForQuests();
         questUI.UpdateQuestUI();
+        acceptQuest.Play();
     }
 
     public bool IsQuestActive(string questId) => activeQuests.Exists(q => q.QuestID == questId);
@@ -69,7 +71,70 @@ public class QuestController : MonoBehaviour
         }
         questUI.UpdateQuestUI();
     }
+    //method to update reputation based objectives, called from reputation manager when rep changes
+    public void CheckReputationForQuests()
+    {
+        foreach(QuestProgress quest in activeQuests.ToArray())
+        {
+            foreach(QuestObjective questObjective in quest.objectives)
+            {
+                if (questObjective.type != ObjectiveType.Custom || questObjective.objectiveID != "rep") continue;
+                int newAmount = Mathf.Min(reputationManager.currentReputation, questObjective.requiredAmount);
+                if (questObjective.currentAmount != newAmount)
+                {
+                    questObjective.currentAmount = newAmount;
+                }
+            }
+            if (IsQuestCompleted(quest.QuestID))
+            {
+                HandInQuest(quest.QuestID);
+            }
+        }
+        questUI.UpdateQuestUI();
+    }
 
+    public void CompletedCustomObjective(Quest quest)
+    {
+        foreach(QuestProgress questProgress in activeQuests.ToArray())
+        {
+            if (questProgress.QuestID != quest.questID) continue;
+            foreach(QuestObjective questObjective in questProgress.objectives)
+            {
+                if (questObjective.type != ObjectiveType.Custom) continue;
+                if(questObjective.objectiveID == "rep")
+                {
+                    questObjective.currentAmount = reputationManager.currentReputation;
+                    questUI.UpdateQuestUI();
+                }
+                if(questObjective.currentAmount >= questObjective.requiredAmount) continue;
+                questObjective.currentAmount++;
+            }
+            if(IsQuestCompleted(questProgress.QuestID))
+            {
+                HandInQuest(questProgress.QuestID);
+            }
+        }
+        questUI.UpdateQuestUI();
+    }
+
+    public void CompleteTalkingObjective(Quest quest)
+    {
+        foreach(QuestProgress questProgress in activeQuests.ToArray())
+        {
+            if (questProgress.QuestID != quest.questID) continue;
+            foreach(QuestObjective questObjective in questProgress.objectives)
+            {
+                if (questObjective.type != ObjectiveType.Talk) continue;
+                if(questObjective.currentAmount >= questObjective.requiredAmount) continue;
+                questObjective.currentAmount++;
+            }
+            if(IsQuestCompleted(questProgress.QuestID))
+            {
+                HandInQuest(questProgress.QuestID);
+            }
+        }
+        questUI.UpdateQuestUI();
+    }
     public void CheckExploredForQuests()
     {
         // Update all active quests for Explore objectives based on exploredLocations
@@ -131,6 +196,7 @@ public class QuestController : MonoBehaviour
             activeQuests.Remove(quest);
             completion.Play();
             questUI.UpdateQuestUI();
+            RewardsController.Instance.GiveQuestRewards(quest.quest);
         }
     }
 
@@ -176,5 +242,15 @@ public class QuestController : MonoBehaviour
         return true;
     }
 
-
+    public bool QuestActive(Quest quest)
+    {
+        foreach(QuestProgress activeQuest in activeQuests)
+        {
+            if(activeQuest.QuestID == quest.questID)
+            {
+                return true;
+            }
+        }
+        return false;
+    }
 }

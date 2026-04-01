@@ -121,6 +121,20 @@ public class InventoryController : MonoBehaviour
         return invData;
     }
 
+
+    public bool HasItem(int itemId)
+    {
+        foreach (Transform slotTransform in inventoryPanel.transform)
+        {
+            Slot slot = slotTransform.GetComponent<Slot>();
+            if (slot.currentItem != null)
+            {
+                Item item = slot.currentItem.GetComponent<Item>();
+                if (item.Id == itemId) return true;
+            }
+        }
+        return false;
+    }
     public void SetInventoryItems(List<InventorySaveData> inventorySaveData)
     {
         //clear inv panel

@@ -18,6 +18,8 @@ public class NPCDialogue : ScriptableObject
 
     public DialogueChoice[] dialogueChoices;
 
+    public int lowRepIndex;
+    public int highRepIndex;
     public int questInProgressIndex; //what is said while quest is in progress
     public int questCompletedIndex; //what is said when quest is completed
     public Quest quest; //quest NPC gives

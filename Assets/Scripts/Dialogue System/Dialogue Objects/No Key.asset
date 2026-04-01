@@ -10,28 +10,22 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 610c7b86c03024d4fbcc76c70f04b578, type: 3}
-  m_Name: Starting Dialoge
+  m_Name: No Key
   m_EditorClassIdentifier: Assembly-CSharp::NPCDialogue
-  npcName: You
+  npcName: 
   dialogueLines:
-  - I need to find a way out of here
-  - I need to find a way out of here
-  - I should explore the house first...
-  - Maybe just downstairs...
-  autoProgressLines: 01000000
-  endDialogueLines: 00000101
+  - It's locked
+  - I need a key
+  autoProgressLines: 0100
+  endDialogueLines: 0001
   autoProgressDelay: 0.5
   typingSpeed: 0.05
   voiceSound: {fileID: 0}
   voicePitch: 1
-  dialogueChoices:
-  - dialogueIndex: 1
-    choices:
-    - Explore the house
-    - Just explore downstairs
-    nextDialogueIndexes: 0200000003000000
-    givesQuest: 0100
+  dialogueChoices: []
+  lowRepIndex: 0
+  highRepIndex: 0
   questInProgressIndex: 0
   questCompletedIndex: 0
-  quest: {fileID: 11400000, guid: 879576f2e35d88841bcdad03dc5929af, type: 2}
+  quest: {fileID: 0}
   reputationThreshold: 0

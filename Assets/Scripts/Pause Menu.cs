@@ -101,9 +101,9 @@ public class PauseMenu : MonoBehaviour
         settings.SetActive(false);
     }
 
-    public bool PauseCheck()
+    public void PauseCheck()
     {
-        return isGamePaused;
+        isGamePaused = !isGamePaused;
     }
 
    
