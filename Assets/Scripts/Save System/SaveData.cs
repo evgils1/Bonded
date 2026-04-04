@@ -11,4 +11,6 @@ public class SaveData
     public List<QuestProgress> questProgressData;
     public List<string> handinQuestIDs;
     public int reputation;
+
+    public int volumeLevel;
 }

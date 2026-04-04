@@ -19,6 +19,7 @@ public class NPC : MonoBehaviour
     private GameObject player;
     private CatFreed catFreed;
 
+
     private void Start()
     {
         dialogueUI = DialogueController.Instance;
@@ -71,7 +72,7 @@ public class NPC : MonoBehaviour
         SyncQuestState();
 
         //set dialogue based on quest
-        if (reputationManager.currentReputation < dialogueData.reputationThreshold)
+        if (reputationManager.reputation < dialogueData.reputationThreshold)
         {
 
             dialogueIndex = dialogueData.lowRepIndex;

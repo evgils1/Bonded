@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.UI;
 
 public class ReputationManager : MonoBehaviour
 {
@@ -13,11 +14,11 @@ public class ReputationManager : MonoBehaviour
     public int reputationChangeRate;
 
     public int currentReputation;
+    public Slider reputationSlider;
 
     private void Start()
     {
         reputationChangeRate = 5;
-        reputation = 15;
         max = 100;
         min = 0;
     }
@@ -28,6 +29,7 @@ public class ReputationManager : MonoBehaviour
         {
             Debug.Log("Current reputation: " + reputation);
         }
+        SetReputation();
     }
 
     public void DecreaseReputation(int amount)
@@ -52,5 +54,10 @@ public class ReputationManager : MonoBehaviour
         }
         Debug.Log("Reputation increased. Current reputation: " + reputation);
         QuestController.Instance.CheckReputationForQuests();
+    }
+
+    public void SetReputation()
+    {
+        reputationSlider.value = reputation;
     }
 }

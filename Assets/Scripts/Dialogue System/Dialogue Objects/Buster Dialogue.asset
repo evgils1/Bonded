@@ -49,4 +49,4 @@ MonoBehaviour:
   questInProgressIndex: 11
   questCompletedIndex: 12
   quest: {fileID: 11400000, guid: a231e4a6d3c74ec4b89dbaffbf907f40, type: 2}
-  reputationThreshold: 15
+  reputationThreshold: 14

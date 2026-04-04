@@ -24,6 +24,7 @@ public class TalkQuestRedemption : MonoBehaviour
         }
         if (givesQuest && npcScript.dialogueIndex == dialogueIndexToGiveQuest)
         {
+            Debug.Log("Giving quest: " + questToGive.questName);
             QuestController.Instance.AcceptQuest(questToGive);
             if(this.gameObject.name == "Black Cat")
             {

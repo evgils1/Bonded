@@ -13,7 +13,7 @@ public class StartMenu : MonoBehaviour
     }
     private void Update()
     {
-        if (Input.GetKeyDown(KeyCode.Escape))
+        if (Input.GetKeyDown(KeyCode.Return))
         {
             CloseUI();
         }
@@ -21,5 +21,6 @@ public class StartMenu : MonoBehaviour
     public void CloseUI()
     {
         startMenuUI.SetActive(false);
+        this.enabled = false;
     }
 }

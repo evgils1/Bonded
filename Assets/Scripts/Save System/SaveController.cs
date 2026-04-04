@@ -27,7 +27,7 @@ public class SaveController : MonoBehaviour
             inventorySaveData = inventoryController.GetInventoryItems(),
             questProgressData = QuestController.Instance.activeQuests,
             handinQuestIDs = QuestController.Instance.handinQuestIDs,
-            reputation = reputationController.currentReputation
+            reputation = reputationController.reputation
         };
 
         File.WriteAllText(saveLocation, JsonUtility.ToJson(saveData));
@@ -45,7 +45,7 @@ public class SaveController : MonoBehaviour
             QuestController.Instance.LoadQuestProgress(saveData.questProgressData);
             QuestController.Instance.handinQuestIDs = saveData.handinQuestIDs;
 
-            reputationController.currentReputation = saveData.reputation;
+            reputationController.reputation = saveData.reputation;
         }
         else
         {

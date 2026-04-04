@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class BuildingInteraction : MonoBehaviour
@@ -6,7 +7,7 @@ public class BuildingInteraction : MonoBehaviour
     public GameObject interactionPrompt;
     public Vector3 teleportLocation;
     public Quaternion teleportRotation;
-    private GameObject player;
+    public GameObject player;
 
     public bool givesQuest;
     public bool completesQuest;
@@ -20,10 +21,17 @@ public class BuildingInteraction : MonoBehaviour
     public int requiredReputation;
     private ReputationManager reputationManager;
 
+    private PlayerMovement playerMovement;
+    private FirstPersonLook playerLook;
+    public NPC npcScript;
+    public GameObject endScene;
     private void Start()
     {
         interactionPrompt.SetActive(false);
         reputationManager = FindAnyObjectByType<ReputationManager>();
+        playerMovement = player.GetComponent<PlayerMovement>();
+        playerLook = player.GetComponentInChildren<FirstPersonLook>();
+        NPC npcScript = GetComponent<NPC>();
 
     }
     private void Update()
@@ -44,20 +52,26 @@ public class BuildingInteraction : MonoBehaviour
         player.transform.position = teleportLocation;
         player.transform.rotation = teleportRotation;
 
-        if (endsGame && QuestController.Instance.IsQuestActive(endQuest.questID) && reputationManager.currentReputation >= requiredReputation)
+        if (endsGame && QuestController.Instance.IsQuestActive(endQuest.questID))
         {
-            Debug.Log("Game Ended");
+            Debug.Log("End game");
             //disable movement
-
+            playerMovement.enabled = false;
+            playerLook.enabled = false;
             //trigger end pop up with quit option
-        }
+            endScene.SetActive(true);
+            npcScript.StartDialogue();
+            //activate end game collision
 
+            //disable this
+            this.enabled = false;
+            return;
+        }
+        Debug.Log("No end game");
         if (completesQuest)
         {
-            Debug.Log("Completed Quest: " + questToComplete.questName);
             QuestController.Instance.CompletedCustomObjective(questToComplete);
         }
-
         if (givesQuest)
         {
             for (int i = 0; i < questToGive.Length; i++)

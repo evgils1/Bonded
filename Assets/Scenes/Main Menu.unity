@@ -2272,9 +2272,37 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 274501221}
     - target: {fileID: 3409813623461994563, guid: ab4e73e855230444e8d4727a52481b78, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 3409813623461994563, guid: ab4e73e855230444e8d4727a52481b78, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3409813623461994563, guid: ab4e73e855230444e8d4727a52481b78, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
       objectReference: {fileID: 1121600385}
+    - target: {fileID: 3409813623461994563, guid: ab4e73e855230444e8d4727a52481b78, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_Target
+      value: 
+      objectReference: {fileID: 5533730057854676076}
+    - target: {fileID: 3409813623461994563, guid: ab4e73e855230444e8d4727a52481b78, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3409813623461994563, guid: ab4e73e855230444e8d4727a52481b78, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_MethodName
+      value: OpenWeb
+      objectReference: {fileID: 0}
+    - target: {fileID: 3409813623461994563, guid: ab4e73e855230444e8d4727a52481b78, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_TargetAssemblyTypeName
+      value: MainMenu, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 3409813623461994563, guid: ab4e73e855230444e8d4727a52481b78, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 4321646650279218993, guid: ab4e73e855230444e8d4727a52481b78, type: 3}
       propertyPath: m_Colors.m_DisabledColor.a
       value: 0.15294118
@@ -2480,6 +2508,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: ab4e73e855230444e8d4727a52481b78, type: 3}
+--- !u!114 &5533730057854676076 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2399097852352319223, guid: ab4e73e855230444e8d4727a52481b78, type: 3}
+  m_PrefabInstance: {fileID: 5533730057854676075}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c19b6298c1a5efe48a6ccec718d8661e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

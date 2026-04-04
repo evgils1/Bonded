@@ -34,4 +34,8 @@ public class MainMenu : MonoBehaviour
     {
         Application.Quit();
     }
+    public void OpenWeb()
+    {
+        Application.OpenURL("https://forms.gle/odVByVZKM8T4KEv2A");
+    }
 }

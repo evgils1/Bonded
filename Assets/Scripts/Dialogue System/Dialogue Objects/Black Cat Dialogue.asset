@@ -23,12 +23,13 @@ MonoBehaviour:
   - Come back later!
   - You found me!
   - You've probably had such an adventure
+  - You've probably had such an adventure
   - Well, let's go
   - Lead the way!
   - Lead the way!
   - This plan won't work if they can't trust you!
-  autoProgressLines: 01010101000100010101010100
-  endDialogueLines: 00000000000001000000000101
+  autoProgressLines: 0101010100010001010101010100
+  endDialogueLines: 0000000000000100000000000101
   autoProgressDelay: 0.5
   typingSpeed: 0.05
   voiceSound: {fileID: 0}
@@ -43,15 +44,15 @@ MonoBehaviour:
     choices:
     - That's a good idea
     nextDialogueIndexes: 05000000
-    givesQuest: 01
-  - dialogueIndex: 8
+    givesQuest: 00
+  - dialogueIndex: 9
     choices:
     - You have no idea!
-    nextDialogueIndexes: 09000000
-    givesQuest: 00
+    nextDialogueIndexes: 0a000000
+    givesQuest: 01
   lowRepIndex: 0
   highRepIndex: 7
   questInProgressIndex: 12
   questCompletedIndex: 8
-  quest: {fileID: 11400000, guid: 6d8acd5533b3eac4fa25ff69f3a67bbe, type: 2}
+  quest: {fileID: 11400000, guid: fbd9e86ebdd6c93409b3577bf35fe6e9, type: 2}
   reputationThreshold: 25
