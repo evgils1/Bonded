@@ -21,9 +21,4 @@ public class SettingsMenu : MonoBehaviour
     {
         sfxMixer.SetFloat("SFX", volume);
     }
-
-    public void SetFullScreen(bool isFullScreen)
-    {
-        Screen.fullScreen = isFullScreen;
-    }
 }

@@ -10,6 +10,7 @@ public class MainMenu : MonoBehaviour
 {
     public Button loadButton;
     public GameObject loadShadow;
+    public GameObject settingsPage;
 
     //disable load game if no SaveData.Json exists.
     private string saveFile;
@@ -24,11 +25,17 @@ public class MainMenu : MonoBehaviour
             loadShadow.SetActive(false);    
             
         }
+        settingsPage.SetActive(false);
 
     }
     public void Settings()
     {
-        SceneManager.LoadScene("Settings");
+        settingsPage.SetActive(true);
+    }
+
+    public void CloseSettings()
+    {
+        settingsPage.SetActive(false);
     }
     public void QuitGame()
     {

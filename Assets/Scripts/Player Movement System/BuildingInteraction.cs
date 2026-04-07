@@ -15,6 +15,9 @@ public class BuildingInteraction : MonoBehaviour
     public Quest[] questToGive;
     public Quest questToComplete;
 
+    public GameObject areaToLoad;
+    public GameObject areaToUnload;
+
     [Header("End Game")]
     public bool endsGame;
     public Quest endQuest;
@@ -51,6 +54,8 @@ public class BuildingInteraction : MonoBehaviour
     {
         player.transform.position = teleportLocation;
         player.transform.rotation = teleportRotation;
+        if(areaToLoad != null)  areaToLoad.SetActive(true);
+        if(areaToUnload != null) areaToUnload.SetActive(false);
 
         if (endsGame && QuestController.Instance.IsQuestActive(endQuest.questID))
         {
